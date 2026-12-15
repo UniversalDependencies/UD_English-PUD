@@ -155,7 +155,8 @@
 4	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	aux:pass	5:aux:pass	_
 5	fueled	fuel	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	0:root	_
 6	by	by	ADP	IN	_	11	case	11:case	_
-7	Clinton	Clinton	PROPN	NNP	Number=Sing	11	nmod:poss	11:nmod:poss	SpaceAfter=No
+7-8	Clinton’s	_	_	_	_	_	_	_	_
+7	Clinton	Clinton	PROPN	NNP	Number=Sing	11	nmod:poss	11:nmod:poss	_
 8	’s	's	PART	POS	_	7	case	7:case	_
 9	large	large	ADJ	JJ	Degree=Pos	11	amod	11:amod	_
 10	bank	bank	NOUN	NN	Number=Sing	11	compound	11:compound	_
@@ -166,12 +167,14 @@
 # parallel_id = pud/n01002058
 # text = What she’s saying and what she’s doing, it — actually, it’s unbelievable.
 1	What	what	PRON	WP	PronType=Int	4	obj	4:obj	_
-2	she	she	PRON	PRP	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	4	nsubj	4:nsubj	SpaceAfter=No
+2-3	she’s	_	_	_	_	_	_	_	_
+2	she	she	PRON	PRP	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	4	nsubj	4:nsubj	_
 3	’s	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	aux	4:aux	_
 4	saying	say	VERB	VBG	VerbForm=Ger	17	dislocated	17:dislocated	_
 5	and	and	CCONJ	CC	_	9	cc	9:cc	_
 6	what	what	PRON	WP	PronType=Int	9	obj	9:obj	_
-7	she	she	PRON	PRP	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	9	nsubj	9:nsubj	SpaceAfter=No
+7-8	she’s	_	_	_	_	_	_	_	_
+7	she	she	PRON	PRP	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	9	nsubj	9:nsubj	_
 8	’s	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	aux	9:aux	_
 9	doing	do	VERB	VBG	VerbForm=Ger	4	conj	4:conj:and	SpaceAfter=No
 10	,	,	PUNCT	,	_	17	punct	17:punct	_
@@ -179,7 +182,8 @@
 12	—	—	PUNCT	:	_	11	punct	11:punct	_
 13	actually	actually	ADV	RB	_	17	advmod	17:advmod	SpaceAfter=No
 14	,	,	PUNCT	,	_	13	punct	13:punct	_
-15	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	17	nsubj	17:nsubj	SpaceAfter=No
+15-16	it’s	_	_	_	_	_	_	_	_
+15	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	17	nsubj	17:nsubj	_
 16	’s	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	cop	17:cop	_
 17	unbelievable	unbelievable	ADJ	JJ	Degree=Pos	0	root	0:root	SpaceAfter=No
 18	.	.	PUNCT	.	_	17	punct	17:punct	_
@@ -248,7 +252,8 @@
 4	originally	originally	ADV	RB	_	5	advmod	5:advmod	_
 5	slated	slate	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	0:root	_
 6	for	for	ADP	IN	_	11	case	11:case	_
-7	Washington	Washington	PROPN	NNP	Number=Sing	11	nmod:poss	11:nmod:poss	SpaceAfter=No
+7-8	Washington’s	_	_	_	_	_	_	_	_
+7	Washington	Washington	PROPN	NNP	Number=Sing	11	nmod:poss	11:nmod:poss	_
 8	’s	's	PART	POS	_	7	case	7:case	_
 9	private	private	ADJ	JJ	Degree=Pos	11	amod	11:amod	_
 10	Metropolitan	metropolitan	ADJ	JJ	Degree=Pos	11	amod	11:amod	_
@@ -4264,7 +4269,8 @@
 9	edition	edition	NOUN	NN	Number=Sing	6	obj	6:obj	_
 10	of	of	ADP	IN	_	14	case	14:case	_
 11	“	"	PUNCT	``	_	14	punct	14:punct	SpaceAfter=No
-12	Zettel	zettel	X	FW	_	14	nmod:poss	14:nmod:poss	SpaceAfter=No
+12-13	Zettel’s	_	_	_	_	_	_	_	_
+12	Zettel	zettel	X	FW	_	14	nmod:poss	14:nmod:poss	_
 13	’s	's	X	FW	_	12	case	12:case	_
 14	Traum	traum	X	FW	_	9	nmod	9:nmod:of	SpaceAfter=No
 15	,	,	PUNCT	,	_	14	punct	14:punct	SpaceAfter=No
@@ -4686,7 +4692,8 @@
 7	mantle	mantle	NOUN	NN	Number=Sing	4	nmod	4:nmod:to	_
 8	as	as	ADP	IN	_	12	case	12:case	_
 9	the	the	DET	DT	Definite=Def|PronType=Art	10	det	10:det	_
-10	world	world	NOUN	NN	Number=Sing	12	nmod:poss	12:nmod:poss	SpaceAfter=No
+10-11	world’s	_	_	_	_	_	_	_	_
+10	world	world	NOUN	NN	Number=Sing	12	nmod:poss	12:nmod:poss	_
 11	’s	's	PART	POS	_	10	case	10:case	_
 12	best	good	ADJ	JJS	Degree=Sup	4	nmod	4:nmod:as	_
 13	no	no	ADV	RB	PronType=Neg	14	advmod	14:advmod	_
@@ -4898,7 +4905,8 @@
 # sent_id = n01076030
 # parallel_id = pud/n01076030
 # text = He’s spoken in favour of torture.
-1	He	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	nsubj	3:nsubj	SpaceAfter=No
+1-2	He’s	_	_	_	_	_	_	_	_
+1	He	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	nsubj	3:nsubj	_
 2	’s	have	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	aux	3:aux	_
 3	spoken	speak	VERB	VBN	Tense=Past|VerbForm=Part	0	root	0:root	_
 4	in	in	ADP	IN	_	5	case	5:case	_
@@ -4990,7 +4998,8 @@
 15	unassuming	unassuming	ADJ	JJ	Degree=Pos	13	xcomp	13:xcomp	_
 16	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	17	nsubj	17:nsubj	_
 17	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	15	ccomp	15:ccomp	_
-18	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	21	nsubj	21:nsubj	SpaceAfter=No
+18-19	it’s	_	_	_	_	_	_	_	_
+18	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	21	nsubj	21:nsubj	_
 19	’s	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	21	cop	21:cop	_
 20	another	another	DET	DT	PronType=Ind	21	det	21:det	_
 21	assistant	assistant	NOUN	NN	Number=Sing	17	ccomp	17:ccomp	SpaceAfter=No
@@ -5006,7 +5015,8 @@
 5	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	6	nmod:poss	6:nmod:poss	_
 6	heart	heart	NOUN	NN	Number=Sing	2	obl	2:obl:at	SpaceAfter=No
 7	;	;	PUNCT	:	_	2	punct	2:punct	_
-8	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	12	nsubj	12:nsubj	SpaceAfter=No
+8-9	it’s	_	_	_	_	_	_	_	_
+8	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	12	nsubj	12:nsubj	_
 9	’s	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	cop	12:cop	_
 10	the	the	DET	DT	Definite=Def|PronType=Art	12	det	12:det	_
 11	only	only	ADJ	JJ	Degree=Pos	12	amod	12:amod	_
@@ -5422,7 +5432,8 @@
 # sent_id = n01086031
 # parallel_id = pud/n01086031
 # text = That’s just legitimately horrendous.
-1	That	that	PRON	DT	Number=Sing|PronType=Dem	5	nsubj	5:nsubj	SpaceAfter=No
+1-2	That’s	_	_	_	_	_	_	_	_
+1	That	that	PRON	DT	Number=Sing|PronType=Dem	5	nsubj	5:nsubj	_
 2	’s	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	5:cop	_
 3	just	just	ADV	RB	_	5	advmod	5:advmod	_
 4	legitimately	legitimately	ADV	RB	_	5	advmod	5:advmod	_
@@ -5433,7 +5444,8 @@
 # sent_id = n01087005
 # parallel_id = pud/n01087005
 # text = It’s fair to say that Rocco Catalano works, lives and breathes retro.
-1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	3	expl	3:expl	SpaceAfter=No
+1-2	It’s	_	_	_	_	_	_	_	_
+1	It	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	3	expl	3:expl	_
 2	’s	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	3:cop	_
 3	fair	fair	ADJ	JJ	Degree=Pos	0	root	0:root	_
 4	to	to	PART	TO	_	5	mark	5:mark	_
@@ -5454,7 +5466,8 @@
 # text = I think that’s why they immersed themselves in pattern and colour.
 1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	2:nsubj	_
 2	think	think	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	0:root	_
-3	that	that	PRON	DT	Number=Sing|PronType=Dem	4	nsubj	4:nsubj	SpaceAfter=No
+3-4	that’s	_	_	_	_	_	_	_	_
+3	that	that	PRON	DT	Number=Sing|PronType=Dem	4	nsubj	4:nsubj	_
 4	’s	be	VERB	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	ccomp	2:ccomp	_
 5	why	why	ADV	WRB	PronType=Int	7	advmod	7:advmod	_
 6	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	7	nsubj	7:nsubj	_
@@ -5612,7 +5625,8 @@
 10	,	,	PUNCT	,	_	16	punct	16:punct	_
 11	this	this	DET	DT	Number=Sing|PronType=Dem	13	det	13:det	_
 12	one	one	NUM	CD	NumForm=Word|NumType=Card	13	nummod	13:nummod	_
-13	woman	woman	NOUN	NN	Number=Sing	15	nmod:poss	15:nmod:poss	SpaceAfter=No
+13-14	woman’s	_	_	_	_	_	_	_	_
+13	woman	woman	NOUN	NN	Number=Sing	15	nmod:poss	15:nmod:poss	_
 14	’s	's	PART	POS	_	13	case	13:case	_
 15	face	face	NOUN	NN	Number=Sing	16	nsubj	16:nsubj|17:nsubj:xsubj	_
 16	kept	keep	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	2	conj	2:conj:and	_
@@ -5730,7 +5744,8 @@
 # parallel_id = pud/n01091019
 # text = The RSPB’s stance has also brought it into conflict with many leading conservationists, from the author of the petition, Mark Avery, to the TV presenter Chris Packham.
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	2:det	_
-2	RSPB	RSPB	PROPN	NNP	Abbr=Yes|Number=Sing	4	nmod:poss	4:nmod:poss	SpaceAfter=No
+2-3	RSPB’s	_	_	_	_	_	_	_	_
+2	RSPB	RSPB	PROPN	NNP	Abbr=Yes|Number=Sing	4	nmod:poss	4:nmod:poss	_
 3	’s	's	PART	POS	_	2	case	2:case	_
 4	stance	stance	NOUN	NN	Number=Sing	7	nsubj	7:nsubj	_
 5	has	have	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	aux	7:aux	_
@@ -5766,11 +5781,13 @@
 # sent_id = n01092008
 # parallel_id = pud/n01092008
 # text = Let’s just say he’s wrong.
-1	Let	let	VERB	VB	VerbForm=Inf	0	root	0:root	SpaceAfter=No
+1-2	Let’s	_	_	_	_	_	_	_	_
+1	Let	let	VERB	VB	VerbForm=Inf	0	root	0:root	_
 2	’s	we	PRON	PRP	Case=Acc|Number=Plur|Person=1|PronType=Prs	1	obj	1:obj|4:nsubj:xsubj	_
 3	just	just	ADV	RB	_	4	advmod	4:advmod	_
 4	say	say	VERB	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	1	xcomp	1:xcomp	_
-5	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	7	nsubj	7:nsubj	SpaceAfter=No
+5-6	he’s	_	_	_	_	_	_	_	_
+5	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	7	nsubj	7:nsubj	_
 6	’s	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	cop	7:cop	_
 7	wrong	wrong	ADJ	JJ	Degree=Pos	4	ccomp	4:ccomp	SpaceAfter=No
 8	.	.	PUNCT	.	_	1	punct	1:punct	_
@@ -5781,7 +5798,8 @@
 1	And	and	CCONJ	CC	_	6	cc	6:cc	_
 2	what	what	PRON	WP	PronType=Int	6	nsubj	6:nsubj	_
 3	about	about	ADP	IN	_	6	case	6:case	_
-4	Australia	Australia	PROPN	NNP	Number=Sing	6	nmod:poss	6:nmod:poss	SpaceAfter=No
+4-5	Australia’s	_	_	_	_	_	_	_	_
+4	Australia	Australia	PROPN	NNP	Number=Sing	6	nmod:poss	6:nmod:poss	_
 5	’s	's	PART	POS	_	4	case	4:case	_
 6	position	position	NOUN	NN	Number=Sing	0	root	0:root	SpaceAfter=No
 7	?	?	PUNCT	.	_	6	punct	6:punct	_
@@ -5913,7 +5931,8 @@
 1	Conservationists	conservationist	NOUN	NNS	Number=Plur	2	nsubj	2:nsubj	_
 2	welcomed	welcome	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
 3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	4:det	_
-4	commission	commission	NOUN	NN	Number=Sing	6	nmod:poss	6:nmod:poss	SpaceAfter=No
+4-5	commission’s	_	_	_	_	_	_	_	_
+4	commission	commission	NOUN	NN	Number=Sing	6	nmod:poss	6:nmod:poss	_
 5	’s	's	PART	POS	_	4	case	4:case	_
 6	announcement	announcement	NOUN	NN	Number=Sing	2	obj	2:obj	SpaceAfter=No
 7	.	.	PUNCT	.	_	2	punct	2:punct	_
@@ -6309,7 +6328,8 @@
 11	part	part	NOUN	NN	Number=Sing	8	nmod	8:nmod:as	_
 12	of	of	ADP	IN	_	16	case	16:case	_
 13	the	the	DET	DT	Definite=Def|PronType=Art	14	det	14:det	_
-14	People	people	NOUN	NNS	Number=Plur	16	nmod:poss	16:nmod:poss	SpaceAfter=No
+14-15	People’s	_	_	_	_	_	_	_	_
+14	People	people	NOUN	NNS	Number=Plur	16	nmod:poss	16:nmod:poss	_
 15	’s	's	PART	POS	_	14	case	14:case	_
 16	Republic	republic	NOUN	NN	Number=Sing	11	nmod	11:nmod:of	_
 17	of	of	ADP	IN	_	18	case	18:case	Proper=True
@@ -6393,7 +6413,8 @@
 1	He	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nsubj	2:nsubj	_
 2	told	tell	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
 3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	4:det	_
-4	BBC	BBC	PROPN	NNP	Abbr=Yes|Number=Sing	8	nmod:poss	8:nmod:poss	SpaceAfter=No
+4-5	BBC’s	_	_	_	_	_	_	_	_
+4	BBC	BBC	PROPN	NNP	Abbr=Yes|Number=Sing	8	nmod:poss	8:nmod:poss	_
 5	’s	's	PART	POS	_	4	case	4:case	_
 6	Andrew	Andrew	PROPN	NNP	Number=Sing	8	compound	8:compound	_
 7	Marr	Marr	PROPN	NNP	Number=Sing	6	flat	6:flat	_
@@ -6588,7 +6609,8 @@
 1	News	news	NOUN	NN	Number=Sing	14	nsubj	14:nsubj|25:nsubj	_
 2	of	of	ADP	IN	_	6	case	6:case	_
 3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	4:det	_
-4	company	company	NOUN	NN	Number=Sing	6	nmod:poss	6:nmod:poss	SpaceAfter=No
+4-5	company’s	_	_	_	_	_	_	_	_
+4	company	company	NOUN	NN	Number=Sing	6	nmod:poss	6:nmod:poss	_
 5	’s	's	PART	POS	_	4	case	4:case	_
 6	deceit	deceit	NOUN	NN	Number=Sing	1	nmod	1:nmod:of|10:nsubj	_
 7	-	-	PUNCT	,	_	10	punct	10:punct	_
@@ -6800,7 +6822,8 @@
 # sent_id = n01109012
 # parallel_id = pud/n01109012
 # text = Eon’s fixed rate tariff costs £760 and Avro Energy customers would pay around £760 for its Simple and Select tariff.
-1	Eon	Eon	PROPN	NNP	Number=Sing	5	nmod:poss	5:nmod:poss	SpaceAfter=No
+1-2	Eon’s	_	_	_	_	_	_	_	_
+1	Eon	Eon	PROPN	NNP	Number=Sing	5	nmod:poss	5:nmod:poss	_
 2	’s	's	PART	POS	_	1	case	1:case	_
 3	fixed	fix	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	4	amod	4:amod	_
 4	rate	rate	NOUN	NN	Number=Sing	5	compound	5:compound	_
@@ -7311,7 +7334,8 @@
 5	done	do	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	10	advcl	10:advcl:if	_
 6	right	right	ADJ	JJ	Degree=Pos	5	xcomp	5:xcomp	SpaceAfter=No
 7	,	,	PUNCT	,	_	10	punct	10:punct	_
-8	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	10	nsubj	10:nsubj	SpaceAfter=No
+8-9	it’s	_	_	_	_	_	_	_	_
+8	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	10	nsubj	10:nsubj	_
 9	’s	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	cop	10:cop	_
 10	un-detectable	un-detectable	ADJ	JJ	Degree=Pos	0	root	0:root	SpaceAfter=No
 11	.	.	PUNCT	.	_	10	punct	10:punct	_
@@ -7481,7 +7505,8 @@
 13	frontline	frontline	NOUN	NN	Number=Sing	14	compound	14:compound	_
 14	conflict	conflict	NOUN	NN	Number=Sing	11	nmod	11:nmod:of	SpaceAfter=No
 15	,	,	PUNCT	,	_	9	punct	9:punct	_
-16	Doss	Doss	PROPN	NNP	Number=Sing	18	nmod:poss	18:nmod:poss	SpaceAfter=No
+16-17	Doss’s	_	_	_	_	_	_	_	_
+16	Doss	Doss	PROPN	NNP	Number=Sing	18	nmod:poss	18:nmod:poss	_
 17	’s	's	PART	POS	_	16	case	16:case	_
 18	feats	feat	NOUN	NNS	Number=Plur	19	nsubj	19:nsubj	_
 19	belong	belong	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
@@ -7496,7 +7521,8 @@
 # sent_id = n01120010
 # parallel_id = pud/n01120010
 # text = Doss’s story also has an unlikely quality to it that makes it all the more appealing.
-1	Doss	Doss	PROPN	NNP	Number=Sing	3	nmod:poss	3:nmod:poss	SpaceAfter=No
+1-2	Doss’s	_	_	_	_	_	_	_	_
+1	Doss	Doss	PROPN	NNP	Number=Sing	3	nmod:poss	3:nmod:poss	_
 2	’s	's	PART	POS	_	1	case	1:case	_
 3	story	story	NOUN	NN	Number=Sing	5	nsubj	5:nsubj	_
 4	also	also	ADV	RB	_	5	advmod	5:advmod	_
@@ -7598,7 +7624,8 @@
 # parallel_id = pud/n01123010
 # text = But Cotton’s dark deeds did not occur due to some sort of compulsion to kill.
 1	But	but	CCONJ	CC	_	8	cc	8:cc	_
-2	Cotton	Cotton	PROPN	NNP	Number=Sing	5	nmod:poss	5:nmod:poss	SpaceAfter=No
+2-3	Cotton’s	_	_	_	_	_	_	_	_
+2	Cotton	Cotton	PROPN	NNP	Number=Sing	5	nmod:poss	5:nmod:poss	_
 3	’s	's	PART	POS	_	2	case	2:case	_
 4	dark	dark	ADJ	JJ	Degree=Pos	5	amod	5:amod	_
 5	deeds	deed	NOUN	NNS	Number=Plur	8	nsubj	8:nsubj	_
@@ -7680,7 +7707,8 @@
 # sent_id = n01125016
 # parallel_id = pud/n01125016
 # text = London’s landmark South Bank Tower commissioned interior designer Rachel Winham to design the show apartment.
-1	London	London	PROPN	NNP	Number=Sing	6	nmod:poss	6:nmod:poss	SpaceAfter=No
+1-2	London’s	_	_	_	_	_	_	_	_
+1	London	London	PROPN	NNP	Number=Sing	6	nmod:poss	6:nmod:poss	_
 2	’s	's	PART	POS	_	1	case	1:case	_
 3	landmark	landmark	NOUN	NN	Number=Sing	6	compound	6:compound	_
 4	South	South	PROPN	NNP	Number=Sing	5	compound	5:compound	_
