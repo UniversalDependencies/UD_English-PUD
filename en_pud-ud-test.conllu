@@ -506,7 +506,8 @@
 9	,	,	PUNCT	,	_	8	punct	8:punct	_
 10	but	but	CCONJ	CC	_	15	cc	15:cc	_
 11	he	he	PRON	PRP	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	15	nsubj	15:nsubj	_
-12	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	15	cop	15:cop	SpaceAfter=No
+12-13	isn’t	_	_	_	_	_	_	_	_
+12	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	15	cop	15:cop	_
 13	n’t	not	PART	RB	Polarity=Neg	15	advmod	15:advmod	_
 14	always	always	ADV	RB	PronType=Tot	15	advmod	15:advmod	_
 15	alone	alone	ADJ	JJ	Degree=Pos	8	conj	8:conj:but	SpaceAfter=No
@@ -516,7 +517,8 @@
 # parallel_id = pud/n01009054
 # text = “We’ve requested other nations to help us populate the zoo with different species of animals, including a pig,” Saqib said.
 1	“	"	PUNCT	``	_	4	punct	4:punct	SpaceAfter=No
-2	We	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	4	nsubj	4:nsubj	SpaceAfter=No
+2-3	We’ve	_	_	_	_	_	_	_	_
+2	We	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	4	nsubj	4:nsubj	_
 3	’ve	have	AUX	VBP	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	4	aux	4:aux	_
 4	requested	request	VERB	VBN	Tense=Past|VerbForm=Part	25	ccomp	25:ccomp	_
 5	other	other	ADJ	JJ	Degree=Pos	6	amod	6:amod	_
@@ -3841,7 +3843,8 @@
 # text = “I don’t know what G.D.P. growth was during the Washington and Lincoln Administrations, but the institutional developments in those terms had large and long-lasting effects.”
 1	“	"	PUNCT	``	_	5	punct	5:punct	SpaceAfter=No
 2	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	5	nsubj	5:nsubj	_
-3	do	do	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	5	aux	5:aux	SpaceAfter=No
+3-4	don’t	_	_	_	_	_	_	_	_
+3	do	do	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	5	aux	5:aux	_
 4	n’t	not	PART	RB	Polarity=Neg	5	advmod	5:advmod	_
 5	know	know	VERB	VB	VerbForm=Inf	0	root	0:root	_
 6	what	what	PRON	WP	PronType=Int	5	obj	5:obj	_
@@ -3896,7 +3899,8 @@
 19	,	,	PUNCT	,	_	24	punct	24:punct	_
 20	but	but	CCONJ	CC	_	24	cc	24:cc	_
 21	that	that	PRON	DT	Number=Sing|PronType=Dem	24	nsubj	24:nsubj	_
-22	does	do	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	24	aux	24:aux	SpaceAfter=No
+22-23	doesn’t	_	_	_	_	_	_	_	_
+22	does	do	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	24	aux	24:aux	_
 23	n’t	not	PART	RB	Polarity=Neg	24	advmod	24:advmod	_
 24	discredit	discredit	VERB	VB	VerbForm=Inf	2	conj	2:conj:but	_
 25	the	the	DET	DT	Definite=Def|PronType=Art	26	det	26:det	_
@@ -3973,7 +3977,8 @@
 # text = “When I’m playing him, I feel powerful,” the Donald Trump impersonator John Di Domenico explained to Slate last year.
 1	“	"	PUNCT	``	_	9	punct	9:punct	SpaceAfter=No
 2	When	when	ADV	WRB	PronType=Int	5	advmod	5:advmod	_
-3	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	5	nsubj	5:nsubj	SpaceAfter=No
+3-4	I’m	_	_	_	_	_	_	_	_
+3	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	5	nsubj	5:nsubj	_
 4	’m	be	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	5	aux	5:aux	_
 5	playing	play	VERB	VBG	VerbForm=Ger	9	advcl	9:advcl	_
 6	him	he	PRON	PRP	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	obj	5:obj	SpaceAfter=No
@@ -4024,7 +4029,8 @@
 # sent_id = n01062035
 # parallel_id = pud/n01062035
 # text = They’re usually artists who want to do a bunch of stuff.
-1	They	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	4	nsubj	4:nsubj	SpaceAfter=No
+1-2	They’re	_	_	_	_	_	_	_	_
+1	They	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	4	nsubj	4:nsubj	_
 2	’re	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	cop	4:cop	_
 3	usually	usually	ADV	RB	_	4	advmod	4:advmod	_
 4	artists	artist	NOUN	NNS	Number=Plur	0	root	0:root|6:nsubj|8:nsubj:xsubj	_
@@ -4184,7 +4190,8 @@
 4	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	5	nsubj	5:nsubj	_
 5	know	know	VERB	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	acl:relcl	3:acl:relcl	SpaceAfter=No
 6	,	,	PUNCT	,	_	9	punct	9:punct	_
-7	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	9	nsubj	9:nsubj	SpaceAfter=No
+7-8	I’ve	_	_	_	_	_	_	_	_
+7	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	9	nsubj	9:nsubj	_
 8	’ve	have	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	9	aux	9:aux	_
 9	spent	spend	VERB	VBN	Tense=Past|VerbForm=Part	0	root	0:root	_
 10	recent	recent	ADJ	JJ	Degree=Pos	11	amod	11:amod	_
@@ -5089,7 +5096,8 @@
 9	but	but	CCONJ	CC	_	11	cc	11:cc	_
 10	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	11	nsubj	11:nsubj	_
 11	decided	decide	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	2	conj	2:conj:but	_
-12	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	15	nsubj	15:nsubj	SpaceAfter=No
+12-13	they’d	_	_	_	_	_	_	_	_
+12	they	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	15	nsubj	15:nsubj	_
 13	’d	would	AUX	MD	VerbForm=Fin	15	aux	15:aux	_
 14	rather	rather	ADV	RB	_	15	advmod	15:advmod	_
 15	watch	watch	VERB	VB	VerbForm=Inf	11	ccomp	11:ccomp	_
@@ -5106,7 +5114,8 @@
 # parallel_id = pud/n01081022
 # text = We can’t let the presidency go to Donald Trump, someone so racist, sexist and incredibly unqualified to be commander-in-chief.
 1	We	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	4	nsubj	4:nsubj	_
-2	ca	can	AUX	MD	VerbForm=Fin	4	aux	4:aux	SpaceAfter=No
+2-3	can’t	_	_	_	_	_	_	_	_
+2	ca	can	AUX	MD	VerbForm=Fin	4	aux	4:aux	_
 3	n’t	not	PART	RB	Polarity=Neg	4	advmod	4:advmod	_
 4	let	let	VERB	VB	VerbForm=Inf	0	root	0:root	_
 5	the	the	DET	DT	Definite=Def|PronType=Art	6	det	6:det	_
@@ -5720,7 +5729,8 @@
 10	stated	state	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	SpaceAfter=No
 11	:	:	PUNCT	:	_	10	punct	10:punct	_
 12	“	"	PUNCT	``	_	16	punct	16:punct	SpaceAfter=No
-13	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	16	nsubj	16:nsubj	SpaceAfter=No
+13-14	I’d	_	_	_	_	_	_	_	_
+13	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	16	nsubj	16:nsubj	_
 14	’d	would	AUX	MD	VerbForm=Fin	16	aux	16:aux	_
 15	be	be	AUX	VB	VerbForm=Inf	16	cop	16:cop	_
 16	amazed	amazed	ADJ	JJ	Degree=Pos	10	ccomp	10:ccomp	_
@@ -5982,7 +5992,8 @@
 # parallel_id = pud/n01095004
 # text = They didn’t have them in our day, and people without children express through their disapproval all their hatred of modern parenting.
 1	They	they	PRON	PRP	Case=Nom|Number=Plur|Person=3|PronType=Prs	4	nsubj	4:nsubj	_
-2	did	do	AUX	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	4	aux	4:aux	SpaceAfter=No
+2-3	didn’t	_	_	_	_	_	_	_	_
+2	did	do	AUX	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	4	aux	4:aux	_
 3	n’t	not	PART	RB	Polarity=Neg	4	advmod	4:advmod	_
 4	have	have	VERB	VB	VerbForm=Inf	0	root	0:root	_
 5	them	they	PRON	PRP	Case=Acc|Number=Plur|Person=3|PronType=Prs	4	obj	4:obj	_
@@ -6010,7 +6021,8 @@
 # parallel_id = pud/n01095009
 # text = I don’t call it a beast lightly.
 1	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	4:nsubj	_
-2	do	do	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	aux	4:aux	SpaceAfter=No
+2-3	don’t	_	_	_	_	_	_	_	_
+2	do	do	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	aux	4:aux	_
 3	n’t	not	PART	RB	Polarity=Neg	4	advmod	4:advmod	_
 4	call	call	VERB	VB	VerbForm=Inf	0	root	0:root	_
 5	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	4	obj	4:obj|7:nsubj:xsubj	_
@@ -7192,7 +7204,8 @@
 5	incredible	incredible	ADJ	JJ	Degree=Pos	6	amod	6:amod	_
 6	year	year	NOUN	NN	Number=Sing	0	root	0:root	_
 7	and	and	CCONJ	CC	_	10	cc	10:cc	_
-8	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	10	nsubj	10:nsubj	SpaceAfter=No
+8-9	I’m	_	_	_	_	_	_	_	_
+8	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	10	nsubj	10:nsubj	_
 9	’m	be	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	10	cop	10:cop	_
 10	ready	ready	ADJ	JJ	Degree=Pos	6	conj	6:conj:and	_
 11	for	for	SCONJ	IN	_	14	mark	14:mark	_
@@ -7568,7 +7581,8 @@
 8	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	10	cop	10:cop	_
 9	the	the	DET	DT	Definite=Def|PronType=Art	10	det	10:det	_
 10	last	last	ADJ	JJ	Degree=Pos	6	ccomp	6:ccomp	_
-11	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	13	nsubj	13:nsubj	SpaceAfter=No
+11-12	we’d	_	_	_	_	_	_	_	_
+11	we	we	PRON	PRP	Case=Nom|Number=Plur|Person=1|PronType=Prs	13	nsubj	13:nsubj	_
 12	’d	would	AUX	MD	VerbForm=Fin	13	aux	13:aux	_
 13	see	see	VERB	VB	VerbForm=Inf	10	acl:relcl	10:acl:relcl	_
 14	of	of	ADP	IN	_	18	case	18:case	_
@@ -7666,12 +7680,14 @@
 # text = Perhaps it won’t matter as I won’t be troubled long.
 1	Perhaps	perhaps	ADV	RB	_	5	advmod	5:advmod	_
 2	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	5	nsubj	5:nsubj	_
-3	wo	will	AUX	MD	VerbForm=Fin	5	aux	5:aux	SpaceAfter=No
+3-4	won’t	_	_	_	_	_	_	_	_
+3	wo	will	AUX	MD	VerbForm=Fin	5	aux	5:aux	_
 4	n’t	not	PART	RB	Polarity=Neg	5	advmod	5:advmod	_
 5	matter	matter	VERB	VB	VerbForm=Inf	0	root	0:root	_
 6	as	as	SCONJ	IN	_	11	mark	11:mark	_
 7	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	11	nsubj:pass	11:nsubj:pass	_
-8	wo	will	AUX	MD	VerbForm=Fin	11	aux	11:aux	SpaceAfter=No
+8-9	won’t	_	_	_	_	_	_	_	_
+8	wo	will	AUX	MD	VerbForm=Fin	11	aux	11:aux	_
 9	n’t	not	PART	RB	Polarity=Neg	11	advmod	11:advmod	_
 10	be	be	AUX	VB	VerbForm=Inf	11	aux:pass	11:aux:pass	_
 11	troubled	trouble	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	5	advcl	5:advcl:as	_
