@@ -20819,7 +20819,7 @@
 17	fascist	fascist	NOUN	NN	Number=Sing	10	xcomp	10:xcomp	SpaceAfter=No
 18	'	'	PUNCT	''	_	17	punct	17:punct	SpaceAfter=No
 19	,	,	PUNCT	,	_	17	punct	17:punct	_
-20	'	'	PUNCT	''	_	21	punct	21:punct	SpaceAfter=No
+20	'	'	PUNCT	``	_	21	punct	21:punct	SpaceAfter=No
 21	Minister	minister	NOUN	NN	Number=Sing	17	conj	10:xcomp|17:conj:and	_
 22	(	(	PUNCT	-LRB-	_	23	punct	23:punct	SpaceAfter=No
 23	moron	moron	NOUN	NN	Number=Sing	21	appos	21:appos	SpaceAfter=No
