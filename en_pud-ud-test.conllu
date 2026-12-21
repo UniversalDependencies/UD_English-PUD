@@ -20397,7 +20397,7 @@
 12	especially	especially	ADV	RB	_	15	advmod	15:advmod	_
 13	eye	eye	NOUN	NN	Number=Sing	15	obj	15:obj	SpaceAfter=No
 14	-	-	PUNCT	HYPH	_	15	punct	15:punct	SpaceAfter=No
-15	catching	catching	ADJ	JJ	Degree=Pos	0	root	0:root	SpaceAfter=No
+15	catching	catch	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	0:root	SpaceAfter=No
 16	.	.	PUNCT	.	_	15	punct	15:punct	_
 
 # newdoc id = n02081
