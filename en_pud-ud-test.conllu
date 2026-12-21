@@ -170,13 +170,13 @@
 2-3	she’s	_	_	_	_	_	_	_	_
 2	she	she	PRON	PRP	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	4	nsubj	4:nsubj	_
 3	’s	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	aux	4:aux	_
-4	saying	say	VERB	VBG	VerbForm=Ger	17	dislocated	17:dislocated	_
+4	saying	say	VERB	VBG	Tense=Pres|VerbForm=Part	17	dislocated	17:dislocated	_
 5	and	and	CCONJ	CC	_	9	cc	9:cc	_
 6	what	what	PRON	WP	PronType=Int	9	obj	9:obj	_
 7-8	she’s	_	_	_	_	_	_	_	_
 7	she	she	PRON	PRP	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	9	nsubj	9:nsubj	_
 8	’s	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	aux	9:aux	_
-9	doing	do	VERB	VBG	VerbForm=Ger	4	conj	4:conj:and	SpaceAfter=No
+9	doing	do	VERB	VBG	Tense=Pres|VerbForm=Part	4	conj	4:conj:and	SpaceAfter=No
 10	,	,	PUNCT	,	_	17	punct	17:punct	_
 11	it	it	PRON	PRP	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	15	reparandum	15:reparandum	_
 12	—	—	PUNCT	:	_	11	punct	11:punct	_
@@ -222,7 +222,7 @@
 15	technology	technology	NOUN	NN	Number=Sing	16	compound	16:compound	_
 16	lobbyists	lobbyist	NOUN	NNS	Number=Plur	13	obl	13:obl:with	SpaceAfter=No
 17	,	,	PUNCT	,	_	8	punct	8:punct	_
-18	inviting	invite	VERB	VBG	VerbForm=Ger	8	advcl	8:advcl	_
+18	inviting	invite	VERB	VBG	Tense=Pres|VerbForm=Part	8	advcl	8:advcl	_
 19	representatives	representative	NOUN	NNS	Number=Plur	18	obj	18:obj	_
 20	from	from	ADP	IN	_	21	case	21:case	_
 21	Uber	Uber	PROPN	NNP	Number=Sing	19	nmod	19:nmod:from	SpaceAfter=No
@@ -285,7 +285,7 @@
 # text = Rather than teaching the scientific method as a separate unit, for example, students learn science content by applying it.
 1	Rather	rather	ADV	RB	ExtPos=SCONJ	3	mark	3:mark	_
 2	than	than	SCONJ	IN	_	1	fixed	1:fixed	_
-3	teaching	teach	VERB	VBG	VerbForm=Ger	16	advcl	16:advcl:rather_than	_
+3	teaching	teach	VERB	VBG	Tense=Pres|VerbForm=Part	16	advcl	16:advcl:rather_than	_
 4	the	the	DET	DT	Definite=Def|PronType=Art	6	det	6:det	_
 5	scientific	scientific	ADJ	JJ	Degree=Pos	6	amod	6:amod	_
 6	method	method	NOUN	NN	Number=Sing	3	obj	3:obj	_
@@ -302,7 +302,7 @@
 17	science	science	NOUN	NN	Number=Sing	18	compound	18:compound	_
 18	content	content	NOUN	NN	Number=Sing	16	obj	16:obj	_
 19	by	by	SCONJ	IN	_	20	mark	20:mark	_
-20	applying	apply	VERB	VBG	VerbForm=Ger	16	advcl	16:advcl:by	_
+20	applying	apply	VERB	VBG	Tense=Pres|VerbForm=Part	16	advcl	16:advcl:by	_
 21	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	20	obj	20:obj	SpaceAfter=No
 22	.	.	PUNCT	.	_	16	punct	16:punct	_
 
@@ -475,7 +475,7 @@
 23	in	in	ADP	IN	_	24	case	24:case	_
 24	1996	1996	NUM	CD	NumForm=Digit|NumType=Card	22	nmod	22:nmod:in	SpaceAfter=No
 25	,	,	PUNCT	,	_	19	punct	19:punct	_
-26	according	accord	VERB	VBG	ExtPos=ADP|VerbForm=Ger	30	case	30:case	_
+26	according	accord	VERB	VBG	ExtPos=ADP|Tense=Pres|VerbForm=Part	30	case	30:case	_
 27	to	to	ADP	IN	_	26	fixed	26:fixed	_
 28	the	the	DET	DT	Definite=Def|PronType=Art	30	det	30:det	_
 29	Census	census	NOUN	NN	Number=Sing	30	compound	30:compound	_
@@ -535,7 +535,7 @@
 16	of	of	ADP	IN	_	17	case	17:case	_
 17	animals	animal	NOUN	NNS	Number=Plur	15	nmod	15:nmod:of	SpaceAfter=No
 18	,	,	PUNCT	,	_	15	punct	15:punct	_
-19	including	include	VERB	VBG	VerbForm=Ger	21	case	21:case	_
+19	including	include	VERB	VBG	Tense=Pres|VerbForm=Part	21	case	21:case	_
 20	a	a	DET	DT	Definite=Ind|PronType=Art	21	det	21:det	_
 21	pig	pig	NOUN	NN	Number=Sing	15	nmod	15:nmod:including	SpaceAfter=No
 22	,	,	PUNCT	,	_	4	punct	4:punct	SpaceAfter=No
@@ -578,7 +578,7 @@
 4	been	be	AUX	VBN	Tense=Past|VerbForm=Part	5	aux:pass	5:aux:pass	_
 5	charged	charge	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	0:root	_
 6	with	with	SCONJ	IN	_	7	mark	7:mark	_
-7	trying	try	VERB	VBG	VerbForm=Ger	5	advcl	5:advcl:with	_
+7	trying	try	VERB	VBG	Tense=Pres|VerbForm=Part	5	advcl	5:advcl:with	_
 8	to	to	PART	TO	_	9	mark	9:mark	_
 9	kill	kill	VERB	VB	VerbForm=Inf	7	xcomp	7:xcomp	_
 10	her	her	PRON	PRP$	Case=Gen|Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	16	nmod:poss	16:nmod:poss	_
@@ -599,7 +599,7 @@
 4	Price	Price	PROPN	NNP	Number=Sing	3	flat	3:flat	_
 5	III	III	NUM	CD	NumForm=Roman|NumType=Card	3	flat	3:flat	_
 6	by	by	SCONJ	IN	_	7	mark	7:mark	_
-7	pressing	press	VERB	VBG	VerbForm=Ger	2	advcl	2:advcl:by	_
+7	pressing	press	VERB	VBG	Tense=Pres|VerbForm=Part	2	advcl	2:advcl:by	_
 8	his	his	PRON	PRP$	Case=Gen|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	9	nmod:poss	9:nmod:poss	_
 9	face	face	NOUN	NN	Number=Sing	7	obj	7:obj	_
 10	into	into	ADP	IN	_	13	case	13:case	_
@@ -611,7 +611,7 @@
 16	sitting	sitting	NOUN	NN	Number=Sing	17	compound	17:compound	_
 17	room	room	NOUN	NN	Number=Sing	13	nmod	13:nmod:in	_
 18	before	before	SCONJ	IN	_	19	mark	19:mark	_
-19	trying	try	VERB	VBG	VerbForm=Ger	7	advcl	7:advcl:before	_
+19	trying	try	VERB	VBG	Tense=Pres|VerbForm=Part	7	advcl	7:advcl:before	_
 20	to	to	PART	TO	_	21	mark	21:mark	_
 21	do	do	VERB	VB	VerbForm=Inf	19	xcomp	19:xcomp	_
 22	the	the	DET	DT	Definite=Def|PronType=Art	23	det	23:det	_
@@ -1512,7 +1512,7 @@
 23	six	six	NUM	CD	NumForm=Word|NumType=Card	24	nummod	24:nummod	_
 24	months	month	NOUN	NNS	Number=Plur	16	obl	16:obl:for	_
 25	without	without	SCONJ	IN	_	26	mark	26:mark	_
-26	having	have	VERB	VBG	VerbForm=Ger	14	advcl	14:advcl:without	_
+26	having	have	VERB	VBG	Tense=Pres|VerbForm=Part	14	advcl	14:advcl:without	_
 27	any	any	DET	DT	PronType=Ind	29	det	29:det	_
 28	significant	significant	ADJ	JJ	Degree=Pos	29	amod	29:amod	_
 29	impacts	impact	NOUN	NNS	Number=Plur	26	obj	26:obj	_
@@ -1635,7 +1635,7 @@
 5	carrying	carry	VERB	VBG	Tense=Pres|VerbForm=Part	16	ccomp	16:ccomp	_
 6	out	out	ADP	RP	_	5	compound:prt	5:compound:prt	_
 7	punishments	punishment	NOUN	NNS	Number=Plur	5	obj	5:obj	_
-8	using	use	VERB	VBG	VerbForm=Ger	5	advcl	5:advcl	_
+8	using	use	VERB	VBG	Tense=Pres|VerbForm=Part	5	advcl	5:advcl	_
 9	a	a	DET	DT	Definite=Ind|PronType=Art	11	det	11:det	_
 10	high	high	ADJ	JJ	Degree=Pos	11	amod	11:amod	_
 11	beam	beam	NOUN	NN	Number=Sing	8	obj	8:obj	SpaceAfter=No
@@ -1850,7 +1850,7 @@
 7	Serbian	Serbian	ADJ	JJ	Degree=Pos	8	amod	8:amod	Proper=True
 8	nationality	nationality	NOUN	NN	Number=Sing	6	obj	6:obj	_
 9	after	after	SCONJ	IN	_	10	mark	10:mark	_
-10	offering	offer	VERB	VBG	VerbForm=Ger	6	advcl	6:advcl:after	_
+10	offering	offer	VERB	VBG	Tense=Pres|VerbForm=Part	6	advcl	6:advcl:after	_
 11	to	to	PART	TO	_	12	mark	12:mark	_
 12	set	set	VERB	VB	VerbForm=Inf	10	xcomp	10:xcomp	_
 13	up	up	ADP	RP	_	12	compound:prt	12:compound:prt	_
@@ -1929,7 +1929,7 @@
 # sent_id = n01030008
 # parallel_id = pud/n01030008
 # text = According to the city's police department, a fight broke out after "a large group of people... who identified themselves as district authorities" arrived on set on Tuesday.
-1	According	accord	VERB	VBG	ExtPos=ADP|VerbForm=Ger	7	case	7:case	_
+1	According	accord	VERB	VBG	ExtPos=ADP|Tense=Pres|VerbForm=Part	7	case	7:case	_
 2	to	to	ADP	IN	_	1	fixed	1:fixed	_
 3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	4:det	_
 4-5	city's	_	_	_	_	_	_	_	_
@@ -2508,7 +2508,7 @@
 20	India	India	PROPN	NNP	Number=Sing	15	conj	13:nmod:like|15:conj:and	_
 21	and	and	CCONJ	CC	_	22	cc	22:cc	_
 22	China	China	PROPN	NNP	Number=Sing	15	conj	13:nmod:like|15:conj:and	_
-23	stepping	step	VERB	VBG	VerbForm=Ger	4	advcl	4:advcl	_
+23	stepping	step	VERB	VBG	Tense=Pres|VerbForm=Part	4	advcl	4:advcl	_
 24	up	up	ADP	RP	_	23	compound:prt	23:compound:prt	_
 25	to	to	ADP	IN	_	27	case	27:case	_
 26	the	the	DET	DT	Definite=Def|PronType=Art	27	det	27:det	_
@@ -2520,7 +2520,7 @@
 32	a	a	DET	DT	Definite=Ind|PronType=Art	33	det	33:det	_
 33	role	role	NOUN	NN	Number=Sing	31	obj	31:obj	_
 34	in	in	SCONJ	IN	_	35	mark	35:mark	_
-35	reducing	reduce	VERB	VBG	VerbForm=Ger	31	advcl	31:advcl:in	_
+35	reducing	reduce	VERB	VBG	Tense=Pres|VerbForm=Part	31	advcl	31:advcl:in	_
 36	emissions	emission	NOUN	NNS	Number=Plur	35	obj	35:obj	SpaceAfter=No
 37	,	,	PUNCT	,	_	4	punct	4:punct	SpaceAfter=No
 38	"	"	PUNCT	''	_	4	punct	4:punct	_
@@ -2577,7 +2577,7 @@
 13	on	on	ADP	IN	_	14	case	14:case	_
 14	Trump	Trump	PROPN	NNP	Number=Sing	10	obl	10:obl:on	SpaceAfter=No
 15	,	,	PUNCT	,	_	10	punct	10:punct	_
-16	charging	charge	VERB	VBG	VerbForm=Ger	8	advcl	8:advcl	_
+16	charging	charge	VERB	VBG	Tense=Pres|VerbForm=Part	8	advcl	8:advcl	_
 17	that	that	SCONJ	IN	_	29	mark	29:mark	_
 18	his	his	PRON	PRP$	Case=Gen|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	20	nmod:poss	20:nmod:poss	_
 19	disparaging	disparaging	ADJ	JJ	Degree=Pos	20	amod	20:amod	_
@@ -2670,7 +2670,7 @@
 24	has	have	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	25	aux	25:aux	_
 25	come	come	VERB	VBN	Tense=Past|VerbForm=Part	20	ccomp	20:ccomp	_
 26	from	from	SCONJ	IN	_	27	mark	27:mark	_
-27	seeing	see	VERB	VBG	VerbForm=Ger	25	advcl	25:advcl:from	_
+27	seeing	see	VERB	VBG	Tense=Pres|VerbForm=Part	25	advcl	25:advcl:from	_
 28	her	her	PRON	PRP$	Case=Gen|Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	29	nmod:poss	29:nmod:poss	_
 29	friends	friend	NOUN	NNS	Number=Plur	27	obj	27:obj	SpaceAfter=No
 30	.	.	PUNCT	.	_	6	punct	6:punct	_
@@ -2813,7 +2813,7 @@
 15	surpassing	surpass	VERB	VBG	VerbForm=Ger	13	conj	10:acl:for|13:conj:or	_
 16	expectations	expectation	NOUN	NNS	Number=Plur	13	obj	13:obj|15:obj	SpaceAfter=No
 17	,	,	PUNCT	,	_	4	punct	4:punct	_
-18	sharing	share	VERB	VBG	VerbForm=Ger	4	advcl	4:advcl	_
+18	sharing	share	VERB	VBG	Tense=Pres|VerbForm=Part	4	advcl	4:advcl	_
 19	a	a	DET	DT	Definite=Ind|PronType=Art	20	det	20:det	_
 20	pot	pot	NOUN	NN	Number=Sing	18	obj	18:obj	_
 21	of	of	ADP	IN	_	22	case	22:case	_
@@ -3162,7 +3162,7 @@
 15	upon	upon	ADP	IN	_	16	case	16:case	_
 16	completion	completion	NOUN	NN	Number=Sing	11	obl	11:obl:upon	SpaceAfter=No
 17	,	,	PUNCT	,	_	4	punct	4:punct	_
-18	indicating	indicate	VERB	VBG	VerbForm=Ger	4	advcl	4:advcl	_
+18	indicating	indicate	VERB	VBG	Tense=Pres|VerbForm=Part	4	advcl	4:advcl	_
 19	the	the	DET	DT	Definite=Def|PronType=Art	21	det	21:det	_
 20	important	important	ADJ	JJ	Degree=Pos	21	amod	21:amod	_
 21	role	role	NOUN	NN	Number=Sing	18	obj	18:obj	_
@@ -3284,7 +3284,7 @@
 21	's	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	22	cop	22:cop	_
 22	responsible	responsible	ADJ	JJ	Degree=Pos	14	acl:relcl	14:acl:relcl	_
 23	for	for	SCONJ	IN	_	24	mark	24:mark	_
-24	transporting	transport	VERB	VBG	VerbForm=Ger	22	advcl	22:advcl:for	_
+24	transporting	transport	VERB	VBG	Tense=Pres|VerbForm=Part	22	advcl	22:advcl:for	_
 25	oxygen	oxygen	NOUN	NN	Number=Sing	24	obj	24:obj	_
 26	to	to	ADP	IN	_	27	case	27:case	_
 27	tissues	tissue	NOUN	NNS	Number=Plur	24	obl	24:obl:to	_
@@ -3582,7 +3582,7 @@
 1	Many	many	ADJ	JJ	Degree=Pos	2	amod	2:amod	_
 2	people	people	NOUN	NNS	Number=Plur	8	nsubj	8:nsubj	SpaceAfter=No
 3	,	,	PUNCT	,	_	2	punct	2:punct	_
-4	including	include	VERB	VBG	VerbForm=Ger	6	case	6:case	_
+4	including	include	VERB	VBG	Tense=Pres|VerbForm=Part	6	case	6:case	_
 5	Indigenous	indigenous	ADJ	JJ	Degree=Pos	6	amod	6:amod	_
 6	groups	group	NOUN	NNS	Number=Plur	2	nmod	2:nmod:including	SpaceAfter=No
 7	,	,	PUNCT	,	_	2	punct	2:punct	_
@@ -3753,7 +3753,7 @@
 16	around	around	ADV	RB	_	15	advmod	15:advmod	_
 17	to	to	ADP	IN	_	18	case	18:case	_
 18	churches	church	NOUN	NNS	Number=Plur	15	obl	15:obl:to	_
-19	teaching	teach	VERB	VBG	VerbForm=Ger	15	advcl	15:advcl	_
+19	teaching	teach	VERB	VBG	Tense=Pres|VerbForm=Part	15	advcl	15:advcl	_
 20	people	people	NOUN	NNS	Number=Plur	19	iobj	19:iobj	_
 21	how	how	ADV	WRB	PronType=Int	23	advmod	23:advmod	_
 22	to	to	PART	TO	_	23	mark	23:mark	_
@@ -3823,7 +3823,7 @@
 2	economists	economist	NOUN	NNS	Number=Plur	3	nsubj	3:nsubj	_
 3	caution	caution	VERB	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	0:root	_
 4	against	against	SCONJ	IN	_	5	mark	5:mark	_
-5	taking	take	VERB	VBG	VerbForm=Ger	3	advcl	3:advcl:against	_
+5	taking	take	VERB	VBG	Tense=Pres|VerbForm=Part	3	advcl	3:advcl:against	_
 6	this	this	DET	DT	Number=Sing|PronType=Dem	7	det	7:det	_
 7	data	data	NOUN	NN	Number=Sing	5	obj	5:obj	_
 8	as	as	ADP	IN	_	9	case	9:case	_
@@ -3980,7 +3980,7 @@
 3-4	I’m	_	_	_	_	_	_	_	_
 3	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	5	nsubj	5:nsubj	_
 4	’m	be	AUX	VBP	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	5	aux	5:aux	_
-5	playing	play	VERB	VBG	VerbForm=Ger	9	advcl	9:advcl	_
+5	playing	play	VERB	VBG	Tense=Pres|VerbForm=Part	9	advcl	9:advcl	_
 6	him	he	PRON	PRP	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	obj	5:obj	SpaceAfter=No
 7	,	,	PUNCT	,	_	9	punct	9:punct	_
 8	I	I	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	9	nsubj	9:nsubj|10:nsubj:xsubj	_
@@ -4196,11 +4196,11 @@
 9	spent	spend	VERB	VBN	Tense=Past|VerbForm=Part	0	root	0:root	_
 10	recent	recent	ADJ	JJ	Degree=Pos	11	amod	11:amod	_
 11	months	month	NOUN	NNS	Number=Plur	9	obj	9:obj	_
-12	staying	stay	VERB	VBG	VerbForm=Ger	9	advcl	9:advcl	_
+12	staying	stay	VERB	VBG	Tense=Pres|VerbForm=Part	9	advcl	9:advcl	_
 13	up	up	ADP	RP	_	12	compound:prt	12:compound:prt	_
 14	late	late	ADV	RB	Degree=Pos	12	advmod	12:advmod	SpaceAfter=No
 15	,	,	PUNCT	,	_	9	punct	9:punct	_
-16	reading	read	VERB	VBG	VerbForm=Ger	9	advcl	9:advcl	_
+16	reading	read	VERB	VBG	Tense=Pres|VerbForm=Part	9	advcl	9:advcl	_
 17	polls	poll	NOUN	NNS	Number=Plur	16	obj	16:obj	_
 18	in	in	ADP	IN	_	19	case	19:case	_
 19	terror	terror	NOUN	NN	Number=Sing	16	obl	16:obl:in	SpaceAfter=No
@@ -4214,7 +4214,7 @@
 3	retrospective	retrospective	ADJ	JJ	Degree=Pos	4	amod	4:amod	_
 4	voting	voting	NOUN	NN	Number=Sing	2	obj	2:obj	SpaceAfter=No
 5	,	,	PUNCT	,	_	2	punct	2:punct	_
-6	quoting	quote	VERB	VBG	VerbForm=Ger	2	advcl	2:advcl	_
+6	quoting	quote	VERB	VBG	Tense=Pres|VerbForm=Part	2	advcl	2:advcl	_
 7	a	a	DET	DT	Definite=Ind|PronType=Art	8	det	8:det	_
 8	pair	pair	NOUN	NN	Number=Sing	6	obj	6:obj	_
 9	of	of	ADP	IN	_	10	case	10:case	_
@@ -4227,7 +4227,7 @@
 16	more	more	ADV	RBR	Degree=Cmp	17	advmod	17:advmod	_
 17	rational	rational	ADJ	JJ	Degree=Pos	12	xcomp	12:xcomp	_
 18	than	than	SCONJ	IN	_	19	mark	19:mark	_
-19	killing	kill	VERB	VBG	VerbForm=Ger	17	advcl	17:advcl:than	_
+19	killing	kill	VERB	VBG	Tense=Pres|VerbForm=Part	17	advcl	17:advcl:than	_
 20	the	the	DET	DT	Definite=Def|PronType=Art	21	det	21:det	_
 21	pharaoh	pharaoh	NOUN	NN	Number=Sing	19	obj	19:obj	_
 22	when	when	ADV	WRB	PronType=Int	27	mark	27:mark	_
@@ -4282,7 +4282,7 @@
 14	Traum	traum	X	FW	_	9	nmod	9:nmod:of	SpaceAfter=No
 15	,	,	PUNCT	,	_	14	punct	14:punct	SpaceAfter=No
 16	”	"	PUNCT	''	_	14	punct	14:punct	_
-17	removing	remove	VERB	VBG	VerbForm=Ger	6	advcl	6:advcl	_
+17	removing	remove	VERB	VBG	Tense=Pres|VerbForm=Part	6	advcl	6:advcl	_
 18	the	the	DET	DT	Definite=Def|PronType=Art	19	det	19:det	_
 19	bar	bar	NOUN	NN	Number=Sing	17	obj	17:obj	_
 20	to	to	ADP	IN	_	21	case	21:case	_
@@ -4307,7 +4307,7 @@
 # sent_id = n01066068
 # parallel_id = pud/n01066068
 # text = Corresponding with Woods by e-mail, I tried my hand at uncovering an etym.
-1	Corresponding	correspond	VERB	VBG	VerbForm=Ger	8	advcl	8:advcl	_
+1	Corresponding	correspond	VERB	VBG	Tense=Pres|VerbForm=Part	8	advcl	8:advcl	_
 2	with	with	ADP	IN	_	3	case	3:case	_
 3	Woods	Woods	PROPN	NNP	Number=Sing	1	obl	1:obl:with	_
 4	by	by	ADP	IN	_	5	case	5:case	_
@@ -4318,7 +4318,7 @@
 9	my	my	PRON	PRP$	Case=Gen|Number=Sing|Person=1|Poss=Yes|PronType=Prs	10	nmod:poss	10:nmod:poss	_
 10	hand	hand	NOUN	NN	Number=Sing	8	obj	8:obj	_
 11	at	at	SCONJ	IN	_	12	mark	12:mark	_
-12	uncovering	uncover	VERB	VBG	VerbForm=Ger	8	advcl	8:advcl:at	_
+12	uncovering	uncover	VERB	VBG	Tense=Pres|VerbForm=Part	8	advcl	8:advcl:at	_
 13	an	a	DET	DT	Definite=Ind|PronType=Art	14	det	14:det	_
 14	etym	etym	NOUN	NN	Number=Sing	12	obj	12:obj	SpaceAfter=No
 15	.	.	PUNCT	.	_	8	punct	8:punct	_
@@ -4719,7 +4719,7 @@
 5	at	at	ADP	IN	_	6	case	6:case	_
 6	redemption	redemption	NOUN	NN	Number=Sing	4	nmod	4:nmod:at	SpaceAfter=No
 7	,	,	PUNCT	,	_	2	punct	2:punct	_
-8	beating	beat	VERB	VBG	VerbForm=Ger	2	parataxis	2:parataxis	_
+8	beating	beat	VERB	VBG	Tense=Pres|VerbForm=Part	2	parataxis	2:parataxis	_
 9	England	England	PROPN	NNP	Number=Sing	8	obj	8:obj	SpaceAfter=No
 10	.	.	PUNCT	.	_	2	punct	2:punct	_
 
@@ -5498,7 +5498,7 @@
 5	the	the	DET	DT	Definite=Def|PronType=Art	6	det	6:det	_
 6	area	area	NOUN	NN	Number=Sing	2	obl	2:obl:to	_
 7	after	after	SCONJ	IN	_	8	mark	8:mark	_
-8	living	live	VERB	VBG	VerbForm=Ger	2	advcl	2:advcl:after	_
+8	living	live	VERB	VBG	Tense=Pres|VerbForm=Part	2	advcl	2:advcl:after	_
 9	in	in	ADP	IN	_	10	case	10:case	_
 10	London	London	PROPN	NNP	Number=Sing	8	obl	8:obl:in	_
 11	and	and	CCONJ	CC	_	13	cc	13:cc	_
@@ -5609,7 +5609,7 @@
 6	and	and	CCONJ	CC	_	8	cc	8:cc	_
 7	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	aux:pass	8:aux:pass	_
 8	filmed	film	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	3	conj	3:conj:and	_
-9	putting	put	VERB	VBG	VerbForm=Ger	8	advcl	8:advcl	_
+9	putting	put	VERB	VBG	Tense=Pres|VerbForm=Part	8	advcl	8:advcl	_
 10	her	her	PRON	PRP$	Case=Gen|Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	11	nmod:poss	11:nmod:poss	_
 11	sunglasses	sunglasses	NOUN	NNS	Number=Ptan	9	obj	9:obj	_
 12	on	on	ADP	RP	_	9	compound:prt	9:compound:prt	_
@@ -5880,7 +5880,7 @@
 28	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	29	aux:pass	29:aux:pass	_
 29	quoted	quote	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	0:root	_
 30	as	as	SCONJ	IN	_	31	mark	31:mark	_
-31	saying	say	VERB	VBG	VerbForm=Ger	29	advcl	29:advcl:as	SpaceAfter=No
+31	saying	say	VERB	VBG	Tense=Pres|VerbForm=Part	29	advcl	29:advcl:as	SpaceAfter=No
 32	.	.	PUNCT	.	_	29	punct	29:punct	_
 
 # newdoc id = n01093
@@ -6244,7 +6244,7 @@
 25	hammer	hammer	NOUN	NN	Number=Sing	19	obl	19:obl:with	SpaceAfter=No
 26	,	,	PUNCT	,	_	19	punct	19:punct	_
 27	gently	gently	ADV	RB	_	28	advmod	28:advmod	_
-28	knocking	knock	VERB	VBG	VerbForm=Ger	19	advcl	19:advcl	_
+28	knocking	knock	VERB	VBG	Tense=Pres|VerbForm=Part	19	advcl	19:advcl	_
 29	the	the	DET	DT	Definite=Def|PronType=Art	30	det	30:det	_
 30	undercarriage	undercarriage	NOUN	NN	Number=Sing	28	obj	28:obj	SpaceAfter=No
 31	.	.	PUNCT	.	_	10	punct	10:punct	_
@@ -6309,7 +6309,7 @@
 6	most	most	ADV	RBS	Degree=Sup	9	advmod	9:advmod	_
 7	far	far	ADV	RB	Degree=Pos	9	advmod	9:advmod	SpaceAfter=No
 8	-	-	PUNCT	HYPH	_	9	punct	9:punct	SpaceAfter=No
-9	reaching	reach	VERB	VBG	VerbForm=Ger	0	root	0:root	_
+9	reaching	reach	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	0:root	_
 10	by	by	ADP	IN	_	11	case	11:case	_
 11	Beijing	Beijing	PROPN	NNP	Number=Sing	9	obl	9:obl:by	_
 12	since	since	ADP	IN	_	15	case	15:case	_
@@ -6507,7 +6507,7 @@
 8	dropped	drop	VERB	VBN	Tense=Past|VerbForm=Part	4	advcl	4:advcl:because	_
 9	six	six	NUM	CD	NumForm=Word|NumType=Card	10	nummod	10:nummod	_
 10	points	point	NOUN	NNS	Number=Plur	8	obj	8:obj	_
-11	playing	play	VERB	VBG	VerbForm=Ger	8	advcl	8:advcl	_
+11	playing	play	VERB	VBG	Tense=Pres|VerbForm=Part	8	advcl	8:advcl	_
 12	at	at	ADP	IN	_	13	case	13:case	_
 13	home	home	NOUN	NN	Number=Sing	11	obl	11:obl:at	SpaceAfter=No
 14	.	.	PUNCT	.	_	4	punct	4:punct	_
@@ -7038,7 +7038,7 @@
 9	's	's	PART	POS	_	8	case	8:case	_
 10	oceans	ocean	NOUN	NNS	Number=Plur	5	obj	5:obj	_
 11	by	by	SCONJ	IN	_	12	mark	12:mark	_
-12	using	use	VERB	VBG	VerbForm=Ger	5	advcl	5:advcl:by	_
+12	using	use	VERB	VBG	Tense=Pres|VerbForm=Part	5	advcl	5:advcl:by	_
 13	the	the	DET	DT	Definite=Def|PronType=Art	14	det	14:det	_
 14	waste	waste	NOUN	NN	Number=Sing	12	obj	12:obj	_
 15	floating	float	VERB	VBG	VerbForm=Ger	14	acl	14:acl	_
@@ -7124,7 +7124,7 @@
 # sent_id = n01114012
 # parallel_id = pud/n01114012
 # text = Warning that the NHS was now under "enormous pressure," he urged the public to take more responsibility for their own health.
-1	Warning	warn	VERB	VBG	VerbForm=Ger	14	advcl	14:advcl	_
+1	Warning	warn	VERB	VBG	Tense=Pres|VerbForm=Part	14	advcl	14:advcl	_
 2	that	that	SCONJ	IN	_	10	mark	10:mark	_
 3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	4:det	_
 4	NHS	NHS	PROPN	NNP	Abbr=Yes|Number=Sing	10	nsubj	10:nsubj	_
@@ -7232,7 +7232,7 @@
 7	in	in	ADP	IN	_	9	case	9:case	_
 8	the	the	DET	DT	Definite=Def|PronType=Art	9	det	9:det	_
 9	mid-Sixties	mid-sixty	NOUN	NNS	Number=Plur	2	obl	2:obl:in	_
-10	playing	play	VERB	VBG	VerbForm=Ger	2	advcl	2:advcl	_
+10	playing	play	VERB	VBG	Tense=Pres|VerbForm=Part	2	advcl	2:advcl	_
 11	an	a	DET	DT	Definite=Ind|PronType=Art	14	det	14:det	_
 12	asylum	asylum	NOUN	NN	Number=Sing	14	compound	14:compound	SpaceAfter=No
 13	-	-	PUNCT	HYPH	_	14	punct	14:punct	SpaceAfter=No
@@ -7301,7 +7301,7 @@
 # parallel_id = pud/n01116035
 # text = But having allowed Glenda to score such a blinder, who can blame it?
 1	But	but	CCONJ	CC	_	3	cc	3:cc	_
-2	having	have	AUX	VBG	VerbForm=Ger	3	aux	3:aux	_
+2	having	have	AUX	VBG	Tense=Pres|VerbForm=Part	3	aux	3:aux	_
 3	allowed	allow	VERB	VBN	Tense=Past|VerbForm=Part	13	advcl	13:advcl	_
 4	Glenda	Glenda	PROPN	NNP	Number=Sing	3	iobj	3:iobj|6:nsubj:xsubj	_
 5	to	to	PART	TO	_	6	mark	6:mark	_
@@ -7365,7 +7365,7 @@
 # sent_id = n01118010
 # parallel_id = pud/n01118010
 # text = According to the director's own count, to date he has made eight feature films.
-1	According	accord	VERB	VBG	ExtPos=ADP|VerbForm=Ger	7	case	7:case	_
+1	According	accord	VERB	VBG	ExtPos=ADP|Tense=Pres|VerbForm=Part	7	case	7:case	_
 2	to	to	ADP	IN	_	1	fixed	1:fixed	_
 3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	4:det	_
 4-5	director's	_	_	_	_	_	_	_	_
@@ -7459,7 +7459,7 @@
 18	for	for	ADP	IN	_	21	mark	21:mark	_
 19	Sunday	Sunday	PROPN	NNP	Number=Sing	20	compound	20:compound	_
 20	afternoon	afternoon	NOUN	NN	Number=Sing	21	obl:unmarked	21:obl:unmarked	TemporalNPAdjunct=Yes
-21	viewing	view	VERB	VBG	VerbForm=Ger	17	advcl	17:advcl	SpaceAfter=No
+21	viewing	view	VERB	VBG	Tense=Pres|VerbForm=Part	17	advcl	17:advcl	SpaceAfter=No
 22	.	.	PUNCT	.	_	6	punct	6:punct	_
 
 # sent_id = n01119017
@@ -7974,7 +7974,7 @@
 2	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	5:cop	_
 3	all	all	ADV	RB	_	5	advmod	5:advmod	_
 4	about	about	SCONJ	IN	_	5	mark	5:mark	_
-5	getting	get	VERB	VBG	VerbForm=Ger	0	root	0:root	_
+5	getting	get	VERB	VBG	Tense=Pres|VerbForm=Part	0	root	0:root	_
 6	out	out	ADP	RP	_	5	compound:prt	5:compound:prt	_
 7	the	the	DET	DT	Definite=Def|PronType=Art	8	det	8:det	_
 8	vote	vote	NOUN	NN	Number=Sing	5	obj	5:obj	SpaceAfter=No
@@ -8255,7 +8255,7 @@
 11	and	and	CCONJ	CC	_	12	cc	12:cc	_
 12	Australian	Australian	ADJ	JJ	Degree=Pos	10	conj	10:conj:and|13:compound	_
 13	bonds	bond	NOUN	NNS	Number=Plur	14	nsubj	14:nsubj	_
-14	feeling	feel	VERB	VBG	VerbForm=Ger	3	advcl	3:advcl:with	_
+14	feeling	feel	VERB	VBG	Tense=Pres|VerbForm=Part	3	advcl	3:advcl:with	_
 15	the	the	DET	DT	Definite=Def|PronType=Art	17	det	17:det	_
 16	biggest	big	ADJ	JJS	Degree=Sup	17	amod	17:amod	_
 17	impact	impact	NOUN	NN	Number=Sing	14	obj	14:obj	SpaceAfter=No
@@ -8405,7 +8405,7 @@
 10	a	a	DET	DT	Definite=Ind|PronType=Art	11	det	11:det	_
 11	couple	couple	NOUN	NN	Number=Sing	4	advcl	4:advcl:with	SpaceAfter=No
 12	,	,	PUNCT	,	_	4	punct	4:punct	_
-13	eliding	elide	VERB	VBG	VerbForm=Ger	4	advcl	4:advcl	_
+13	eliding	elide	VERB	VBG	Tense=Pres|VerbForm=Part	4	advcl	4:advcl	_
 14	over	over	ADP	IN	_	16	case	16:case	_
 15	a	a	DET	DT	Definite=Ind|PronType=Art	16	det	16:det	_
 16	courtship	courtship	NOUN	NN	Number=Sing	13	obl	13:obl:over|21:nsubj	_
@@ -9065,7 +9065,7 @@
 # parallel_id = pud/n01146046
 # text = By completing this maglev line, I think the government is expecting bigger economical development in Japan.
 1	By	by	SCONJ	IN	_	2	mark	2:mark	_
-2	completing	complete	VERB	VBG	VerbForm=Ger	8	advcl	8:advcl:by	_
+2	completing	complete	VERB	VBG	Tense=Pres|VerbForm=Part	8	advcl	8:advcl:by	_
 3	this	this	DET	DT	Number=Sing|PronType=Dem	5	det	5:det	_
 4	maglev	maglev	NOUN	NN	Number=Sing	5	compound	5:compound	_
 5	line	line	NOUN	NN	Number=Sing	2	obj	2:obj	SpaceAfter=No
@@ -9391,7 +9391,7 @@
 5	in	in	ADP	IN	_	6	case	6:case	_
 6	minerals	mineral	NOUN	NNS	Number=Plur	4	obl	4:obl:in	SpaceAfter=No
 7	,	,	PUNCT	,	_	4	punct	4:punct	_
-8	containing	contain	VERB	VBG	VerbForm=Ger	4	advcl	4:advcl	_
+8	containing	contain	VERB	VBG	Tense=Pres|VerbForm=Part	4	advcl	4:advcl	_
 9	large	large	ADJ	JJ	Degree=Pos	10	amod	10:amod	_
 10	deposits	deposit	NOUN	NNS	Number=Plur	8	obj	8:obj	_
 11	of	of	ADP	IN	_	12	case	12:case	_
@@ -9428,7 +9428,7 @@
 8	is	be	AUX	VBZ	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	cop	9:cop	_
 9	dominant	dominant	ADJ	JJ	Degree=Pos	0	root	0:root	SpaceAfter=No
 10	,	,	PUNCT	,	_	9	punct	9:punct	_
-11	covering	cover	VERB	VBG	VerbForm=Ger	9	advcl	9:advcl	_
+11	covering	cover	VERB	VBG	Tense=Pres|VerbForm=Part	9	advcl	9:advcl	_
 12	a	a	DET	DT	Definite=Ind|PronType=Art	14	det	14:det	_
 13	significant	significant	ADJ	JJ	Degree=Pos	14	amod	14:amod	_
 14	fraction	fraction	NOUN	NN	Number=Sing	11	obj	11:obj	_
@@ -9726,7 +9726,7 @@
 10	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	11	aux:pass	11:aux:pass	_
 11	signed	sign	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	0:root	SpaceAfter=No
 12	,	,	PUNCT	,	_	11	punct	11:punct	_
-13	providing	provide	VERB	VBG	VerbForm=Ger	11	advcl	11:advcl	_
+13	providing	provide	VERB	VBG	Tense=Pres|VerbForm=Part	11	advcl	11:advcl	_
 14	for	for	ADP	IN	_	17	case	17:case	_
 15	limited	limited	ADJ	JJ	Degree=Pos	17	amod	17:amod	_
 16	French	French	ADJ	JJ	Degree=Pos	17	amod	17:amod	Proper=True
@@ -9886,7 +9886,7 @@
 11	several	several	ADJ	JJ	Degree=Pos	12	amod	12:amod	_
 12	months	month	NOUN	NNS	Number=Plur	9	obl	9:obl:for	SpaceAfter=No
 13	,	,	PUNCT	,	_	9	punct	9:punct	_
-14	ushering	usher	VERB	VBG	VerbForm=Ger	9	advcl	9:advcl	_
+14	ushering	usher	VERB	VBG	Tense=Pres|VerbForm=Part	9	advcl	9:advcl	_
 15	in	in	ADP	IN	_	20	case	20:case	_
 16	a	a	DET	DT	Definite=Ind|PronType=Art	17	det	17:det	_
 17-18	region's	_	_	_	_	_	_	_	_
@@ -10103,7 +10103,7 @@
 6	from	from	ADP	IN	_	7	case	7:case	_
 7	Finnish	Finnish	PROPN	NNP	Number=Sing	5	obl	5:obl:from	SpaceAfter=No
 8	,	,	PUNCT	,	_	10	punct	10:punct	_
-9	having	have	AUX	VBG	VerbForm=Ger	10	aux	10:aux	_
+9	having	have	AUX	VBG	Tense=Pres|VerbForm=Part	10	aux	10:aux	_
 10	evolved	evolve	VERB	VBN	Tense=Past|VerbForm=Part	7	acl	7:acl	_
 11	separately	separately	ADV	RB	_	10	advmod	10:advmod	SpaceAfter=No
 12	,	,	PUNCT	,	_	10	punct	10:punct	_
@@ -10349,7 +10349,7 @@
 19	skilled	skilled	ADJ	JJ	Degree=Pos	20	amod	20:amod	_
 20	workers	worker	NOUN	NNS	Number=Plur	17	conj	12:obl:with|17:conj:and	SpaceAfter=No
 21	,	,	PUNCT	,	_	12	punct	12:punct	_
-22	modifying	modify	VERB	VBG	VerbForm=Ger	12	advcl	12:advcl	_
+22	modifying	modify	VERB	VBG	Tense=Pres|VerbForm=Part	12	advcl	12:advcl	_
 23	the	the	DET	DT	Definite=Def|PronType=Art	24	det	24:det	_
 24	system	system	NOUN	NN	Number=Sing	22	obj	22:obj	_
 25	of	of	ADP	IN	_	27	case	27:case	_
@@ -10804,7 +10804,7 @@
 20	army	army	NOUN	NN	Number=Sing	16	nmod	16:nmod:of	_
 21	succeeded	succeed	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	3	conj	3:conj:and	_
 22	in	in	SCONJ	IN	_	23	mark	23:mark	_
-23	completing	complete	VERB	VBG	VerbForm=Ger	21	advcl	21:advcl:in	_
+23	completing	complete	VERB	VBG	Tense=Pres|VerbForm=Part	21	advcl	21:advcl:in	_
 24	the	the	DET	DT	Definite=Def|PronType=Art	25	det	25:det	_
 25	evacuation	evacuation	NOUN	NN	Number=Sing	23	obj	23:obj	SpaceAfter=No
 26	.	.	PUNCT	.	_	3	punct	3:punct	_
@@ -11265,7 +11265,7 @@
 11	power	power	NOUN	NN	Number=Sing	12	compound	12:compound	_
 12	plants	plant	NOUN	NNS	Number=Plur	6	obl	6:obl:in	SpaceAfter=No
 13	,	,	PUNCT	,	_	6	punct	6:punct	_
-14	generating	generate	VERB	VBG	VerbForm=Ger	6	advcl	6:advcl	_
+14	generating	generate	VERB	VBG	Tense=Pres|VerbForm=Part	6	advcl	6:advcl	_
 15	as	as	ADV	RB	ExtPos=ADV	18	advmod	18:advmod	_
 16	much	much	ADJ	JJ	Degree=Pos	15	fixed	15:fixed	_
 17	as	as	ADP	IN	_	15	fixed	15:fixed	_
@@ -11317,7 +11317,7 @@
 37	countries	country	NOUN	NNS	Number=Plur	34	obl	34:obl:into	SpaceAfter=No
 38	,	,	PUNCT	,	_	34	punct	34:punct	_
 39	finally	finally	ADV	RB	_	40	advmod	40:advmod	_
-40	emptying	empty	VERB	VBG	VerbForm=Ger	34	advcl	34:advcl	_
+40	emptying	empty	VERB	VBG	Tense=Pres|VerbForm=Part	34	advcl	34:advcl	_
 41	into	into	ADP	IN	_	44	case	44:case	_
 42	the	the	DET	DT	Definite=Def|PronType=Art	44	det	44:det	_
 43	North	North	PROPN	NNP	Number=Sing	44	compound	44:compound	_
@@ -11721,7 +11721,7 @@
 12	in	in	ADP	IN	_	13	case	13:case	_
 13	1492	1492	NUM	CD	NumForm=Digit|NumType=Card	3	obl	3:obl:in	SpaceAfter=No
 14	,	,	PUNCT	,	_	3	punct	3:punct	_
-15	sparking	spark	VERB	VBG	VerbForm=Ger	3	advcl	3:advcl	_
+15	sparking	spark	VERB	VBG	Tense=Pres|VerbForm=Part	3	advcl	3:advcl	_
 16	a	a	DET	DT	Definite=Ind|PronType=Art	17	det	17:det	_
 17	period	period	NOUN	NN	Number=Sing	15	obj	15:obj	_
 18	of	of	ADP	IN	_	20	case	20:case	_
@@ -12018,7 +12018,7 @@
 17	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	18	nmod:poss	18:nmod:poss	_
 18	turn	turn	NOUN	NN	Number=Sing	12	obl	12:obl:in	SpaceAfter=No
 19	,	,	PUNCT	,	_	12	punct	12:punct	_
-20	starting	start	VERB	VBG	VerbForm=Ger	12	advcl	12:advcl	_
+20	starting	start	VERB	VBG	Tense=Pres|VerbForm=Part	12	advcl	12:advcl	_
 21	a	a	DET	DT	Definite=Ind|PronType=Art	23	det	23:det	_
 22	chain	chain	NOUN	NN	Number=Sing	23	compound	23:compound	_
 23	reaction	reaction	NOUN	NN	Number=Sing	20	obj	20:obj	SpaceAfter=No
@@ -12086,7 +12086,7 @@
 12	a	a	DET	DT	Definite=Ind|PronType=Art	13	det	13:det	_
 13	million	million	NUM	CD	NumForm=Word|NumType=Card	7	nmod	7:nmod:of	SpaceAfter=No
 14	,	,	PUNCT	,	_	5	punct	5:punct	_
-15	making	make	VERB	VBG	VerbForm=Ger	5	advcl	5:advcl	_
+15	making	make	VERB	VBG	Tense=Pres|VerbForm=Part	5	advcl	5:advcl	_
 16	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	15	obj	15:obj|19:nsubj:xsubj	_
 17	the	the	DET	DT	Definite=Def|PronType=Art	19	det	19:det	_
 18	largest	large	ADJ	JJS	Degree=Sup	19	amod	19:amod	_
@@ -12208,7 +12208,7 @@
 18	the	the	DET	DT	Definite=Def|PronType=Art	19	det	19:det	_
 19	lands	land	NOUN	NNS	Number=Plur	16	obl	16:obl:to	SpaceAfter=No
 20	;	;	PUNCT	:	_	16	punct	16:punct	_
-21	stemming	stem	VERB	VBG	VerbForm=Ger	31	advcl	31:advcl	_
+21	stemming	stem	VERB	VBG	Tense=Pres|VerbForm=Part	31	advcl	31:advcl	_
 22	from	from	ADP	IN	_	23	case	23:case	_
 23	this	this	PRON	DT	Number=Sing|PronType=Dem	21	obl	21:obl:from	SpaceAfter=No
 24	,	,	PUNCT	,	_	31	punct	31:punct	_
@@ -12461,11 +12461,11 @@
 16	the	the	DET	DT	Definite=Def|PronType=Art	17	det	17:det	_
 17	groundwork	groundwork	NOUN	NN	Number=Sing	15	obj	15:obj	_
 18	for	for	SCONJ	IN	_	19	mark	19:mark	_
-19	promoting	promote	VERB	VBG	VerbForm=Ger	17	advcl	17:advcl:for	_
+19	promoting	promote	VERB	VBG	Tense=Pres|VerbForm=Part	17	advcl	17:advcl:for	_
 20	the	the	DET	DT	Definite=Def|PronType=Art	21	det	21:det	_
 21	book	book	NOUN	NN	Number=Sing	19	obj	19:obj	_
 22	by	by	SCONJ	IN	_	23	mark	23:mark	_
-23	sending	send	VERB	VBG	VerbForm=Ger	15	advcl	15:advcl:by	_
+23	sending	send	VERB	VBG	Tense=Pres|VerbForm=Part	15	advcl	15:advcl:by	_
 24	the	the	DET	DT	Definite=Def|PronType=Art	25	det	25:det	_
 25	manuscript	manuscript	NOUN	NN	Number=Sing	23	obj	23:obj	_
 26	out	out	ADP	RP	_	23	compound:prt	23:compound:prt	_
@@ -12905,7 +12905,7 @@
 9	battle	battle	NOUN	NN	Number=Sing	7	obj	7:obj	_
 10	without	without	SCONJ	IN	_	12	mark	12:mark	_
 11	even	even	ADV	RB	_	12	advmod	12:advmod	_
-12	bothering	bother	VERB	VBG	VerbForm=Ger	7	advcl	7:advcl:without	_
+12	bothering	bother	VERB	VBG	Tense=Pres|VerbForm=Part	7	advcl	7:advcl:without	_
 13	to	to	PART	TO	_	14	mark	14:mark	_
 14	put	put	VERB	VB	VerbForm=Inf	12	xcomp	12:xcomp	_
 15	on	on	ADP	IN	_	14	compound:prt	14:compound:prt	_
@@ -12971,7 +12971,7 @@
 # sent_id = w01053045
 # parallel_id = pud/w01053045
 # text = According to the New Testament, Paul spent eighteen months in Corinth, approximately seventeen years after his conversion.
-1	According	accord	VERB	VBG	ExtPos=ADP|VerbForm=Ger	5	case	5:case	_
+1	According	accord	VERB	VBG	ExtPos=ADP|Tense=Pres|VerbForm=Part	5	case	5:case	_
 2	to	to	ADP	IN	_	1	fixed	1:fixed	_
 3	the	the	DET	DT	Definite=Def|PronType=Art	5	det	5:det	_
 4	New	New	PROPN	NNP	Number=Sing	5	compound	5:compound	_
@@ -13279,7 +13279,7 @@
 # sent_id = w01060039
 # parallel_id = pud/w01060039
 # text = Using an original technique, Shen successfully dredged the canal and demonstrated the formidable value of the silt gathered as a fertilizer.
-1	Using	use	VERB	VBG	VerbForm=Ger	8	advcl	8:advcl	_
+1	Using	use	VERB	VBG	Tense=Pres|VerbForm=Part	8	advcl	8:advcl	_
 2	an	a	DET	DT	Definite=Ind|PronType=Art	4	det	4:det	_
 3	original	original	ADJ	JJ	Degree=Pos	4	amod	4:amod	_
 4	technique	technique	NOUN	NN	Number=Sing	1	obj	1:obj	SpaceAfter=No
@@ -13348,7 +13348,7 @@
 12	south	south	ADV	RB	_	9	advmod	9:advmod	SpaceAfter=No
 13	,	,	PUNCT	,	_	4	punct	4:punct	_
 14	while	while	SCONJ	IN	_	15	mark	15:mark	_
-15	manipulating	manipulate	VERB	VBG	VerbForm=Ger	4	advcl	4:advcl:while	_
+15	manipulating	manipulate	VERB	VBG	Tense=Pres|VerbForm=Part	4	advcl	4:advcl:while	_
 16	several	several	ADJ	JJ	Degree=Pos	19	amod	19:amod	_
 17	incompetent	incompetent	ADJ	JJ	Degree=Pos	19	amod	19:amod	_
 18	Chinese	Chinese	ADJ	JJ	Degree=Pos	19	amod	19:amod	Proper=True
@@ -13442,7 +13442,7 @@
 22	rather	rather	ADV	RB	_	23	advmod	23:advmod	_
 23	vague	vague	ADJ	JJ	Degree=Pos	2	conj	2:conj:and	SpaceAfter=No
 24	,	,	PUNCT	,	_	23	punct	23:punct	_
-25	inspiring	inspire	VERB	VBG	VerbForm=Ger	23	advcl	23:advcl	_
+25	inspiring	inspire	VERB	VBG	Tense=Pres|VerbForm=Part	23	advcl	23:advcl	_
 26	debate	debate	NOUN	NN	Number=Sing	25	obj	25:obj	_
 27	more	more	ADJ	JJR	Degree=Cmp	29	advmod	29:advmod	_
 28	on	on	ADP	IN	_	29	case	29:case	_
@@ -13452,7 +13452,7 @@
 32	meant	mean	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	29	acl:relcl	29:acl:relcl	_
 33	than	than	SCONJ	IN	_	35	mark	35:mark	_
 34	on	on	SCONJ	IN	_	35	mark	35:mark	_
-35	passing	pass	VERB	VBG	VerbForm=Ger	27	advcl	27:advcl:on	_
+35	passing	pass	VERB	VBG	Tense=Pres|VerbForm=Part	27	advcl	27:advcl:on	_
 36	his	his	PRON	PRP$	Case=Gen|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	37	nmod:poss	37:nmod:poss	_
 37	legislation	legislation	NOUN	NN	Number=Sing	35	obj	35:obj	SpaceAfter=No
 38	.	.	PUNCT	.	_	2	punct	2:punct	_
@@ -13791,7 +13791,7 @@
 18	these	this	PRON	DT	Number=Plur|PronType=Dem	20	nsubj:pass	20:nsubj:pass	_
 19	are	be	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	20	aux:pass	20:aux:pass	_
 20	calculated	calculate	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	11	advcl	11:advcl:as	_
-21	according	accord	VERB	VBG	ExtPos=ADP|VerbForm=Ger	25	case	25:case	_
+21	according	accord	VERB	VBG	ExtPos=ADP|Tense=Pres|VerbForm=Part	25	case	25:case	_
 22	to	to	ADP	IN	_	21	fixed	21:fixed	_
 23	the	the	DET	DT	Definite=Def|PronType=Art	25	det	25:det	_
 24	Chinese	Chinese	ADJ	JJ	Degree=Pos	25	amod	25:amod	Proper=True
@@ -13813,7 +13813,7 @@
 9	and	and	CCONJ	CC	_	10	cc	10:cc	_
 10	Asia	Asia	PROPN	NNP	Number=Sing	8	conj	6:nmod:between|8:conj:and	SpaceAfter=No
 11	,	,	PUNCT	,	_	5	punct	5:punct	_
-12	building	build	VERB	VBG	VerbForm=Ger	5	advcl	5:advcl	_
+12	building	build	VERB	VBG	Tense=Pres|VerbForm=Part	5	advcl	5:advcl	_
 13	the	the	DET	DT	Definite=Def|PronType=Art	14	det	14:det	_
 14	Walls	wall	NOUN	NNS	Number=Plur	12	obj	12:obj	_
 15	of	of	ADP	IN	_	17	case	17:case	Proper=True
@@ -14306,7 +14306,7 @@
 22	referenced	reference	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	4	advcl	4:advcl:that	_
 23	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	22	obj	22:obj	_
 24	when	when	ADV	WRB	PronType=Int	25	advmod	25:advmod	_
-25	naming	name	VERB	VBG	VerbForm=Ger	22	advcl	22:advcl	_
+25	naming	name	VERB	VBG	Tense=Pres|VerbForm=Part	22	advcl	22:advcl	_
 26	him	he	PRON	PRP	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	25	obj	25:obj	SpaceAfter=No
 27	.	.	PUNCT	.	_	5	punct	5:punct	_
 
@@ -14422,7 +14422,7 @@
 7	1610	1610	NUM	CD	NumForm=Digit|NumType=Card	5	obl	5:obl:in	SpaceAfter=No
 8	,	,	PUNCT	,	_	5	punct	5:punct	_
 9	although	although	SCONJ	IN	_	10	mark	10:mark	_
-10	incorporating	incorporate	VERB	VBG	VerbForm=Ger	14	advcl	14:advcl:although	_
+10	incorporating	incorporate	VERB	VBG	Tense=Pres|VerbForm=Part	14	advcl	14:advcl:although	_
 11	earlier	early	ADJ	JJR	Degree=Cmp	12	amod	12:amod	_
 12	material	material	NOUN	NN	Number=Sing	10	obj	10:obj	SpaceAfter=No
 13	,	,	PUNCT	,	_	14	punct	14:punct	_
@@ -14916,7 +14916,7 @@
 # sent_id = w01080132
 # parallel_id = pud/w01080132
 # text = Having secured the bordering regions of Macedon, Philip assembled a large Macedonian army and marched deep into Thrace for a long conquering campaign.
-1	Having	have	AUX	VBG	VerbForm=Ger	2	aux	2:aux	_
+1	Having	have	AUX	VBG	Tense=Pres|VerbForm=Part	2	aux	2:aux	_
 2	secured	secure	VERB	VBN	Tense=Past|VerbForm=Part	10	advcl	10:advcl	_
 3	the	the	DET	DT	Definite=Def|PronType=Art	5	det	5:det	_
 4	bordering	border	VERB	VBG	VerbForm=Ger	5	amod	5:amod	_
@@ -15626,7 +15626,7 @@
 20	after	after	ADP	IN	_	22	case	22:case	_
 21	his	his	PRON	PRP$	Case=Gen|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	22	nmod:poss	22:nmod:poss	_
 22	death	death	NOUN	NN	Number=Sing	17	obl	17:obl:after	_
-23	using	use	VERB	VBG	VerbForm=Ger	17	advcl	17:advcl	_
+23	using	use	VERB	VBG	Tense=Pres|VerbForm=Part	17	advcl	17:advcl	_
 24	the	the	DET	DT	Definite=Def|PronType=Art	25	det	25:det	_
 25	name	name	NOUN	NN	Number=Sing	23	obj	23:obj	_
 26	of	of	ADP	IN	_	28	case	28:case	_
@@ -15677,7 +15677,7 @@
 1	Outside	outside	ADP	IN	_	2	case	2:case	_
 2	Japan	Japan	PROPN	NNP	Number=Sing	13	obl	13:obl:outside	SpaceAfter=No
 3	,	,	PUNCT	,	_	13	punct	13:punct	_
-4	beginning	begin	VERB	VBG	VerbForm=Ger	13	advcl	13:advcl	_
+4	beginning	begin	VERB	VBG	Tense=Pres|VerbForm=Part	13	advcl	13:advcl	_
 5	with	with	ADP	IN	_	7	case	7:case	_
 6	Emperor	emperor	NOUN	NN	Number=Sing	7	nmod:desc	7:nmod:desc	_
 7	Shōwa	Shōwa	PROPN	NNP	Number=Sing	4	obl	4:obl:with	SpaceAfter=No
@@ -15825,7 +15825,7 @@
 19	a	a	DET	DT	Definite=Ind|PronType=Art	21	det	21:det	_
 20	viable	viable	ADJ	JJ	Degree=Pos	21	amod	21:amod	_
 21	force	force	NOUN	NN	Number=Sing	17	obl	17:obl:as	_
-22	following	follow	VERB	VBG	VerbForm=Ger	27	case	27:case	_
+22	following	follow	VERB	VBG	Tense=Pres|VerbForm=Part	27	case	27:case	_
 23	their	their	PRON	PRP$	Case=Gen|Number=Plur|Person=3|Poss=Yes|PronType=Prs	27	nmod:poss	27:nmod:poss	_
 24	first	first	ADJ	JJ	Degree=Pos|NumForm=Word|NumType=Ord	27	amod	27:amod	SpaceAfter=No
 25	,	,	PUNCT	,	_	27	punct	27:punct	_
@@ -15837,7 +15837,7 @@
 # sent_id = w01098043
 # parallel_id = pud/w01098043
 # text = According to a genetic study on autosomal data on Roma the source of Southasian Ancestry in Roma is North-West India.
-1	According	accord	VERB	VBG	ExtPos=ADP|VerbForm=Ger	5	case	5:case	_
+1	According	accord	VERB	VBG	ExtPos=ADP|Tense=Pres|VerbForm=Part	5	case	5:case	_
 2	to	to	ADP	IN	_	1	fixed	1:fixed	_
 3	a	a	DET	DT	Definite=Ind|PronType=Art	5	det	5:det	_
 4	genetic	genetic	ADJ	JJ	Degree=Pos	5	amod	5:amod	_
@@ -15977,7 +15977,7 @@
 10	certain	certain	ADJ	JJ	Degree=Pos	11	amod	11:amod	_
 11	ports	port	NOUN	NNS	Number=Plur	19	nsubj:pass	19:nsubj:pass	SpaceAfter=No
 12	,	,	PUNCT	,	_	11	punct	11:punct	_
-13	including	include	VERB	VBG	VerbForm=Ger	14	case	14:case	_
+13	including	include	VERB	VBG	Tense=Pres|VerbForm=Part	14	case	14:case	_
 14	Shanghai	Shanghai	PROPN	NNP	Number=Sing	11	nmod	11:nmod:including	_
 15	and	and	CCONJ	CC	_	16	cc	16:cc	_
 16	Guangzhou	Guangzhou	PROPN	NNP	Number=Sing	14	conj	11:nmod:including|14:conj:and	SpaceAfter=No
@@ -16300,7 +16300,7 @@
 # sent_id = w01105055
 # parallel_id = pud/w01105055
 # text = Using Alvarez's dipole antenna to achieve a very high angular resolution, GCA allows ground-based radar operators watching special precision displays to guide a landing airplane to the runway by transmitting verbal commands to the pilot.
-1	Using	use	VERB	VBG	VerbForm=Ger	15	advcl	15:advcl	_
+1	Using	use	VERB	VBG	Tense=Pres|VerbForm=Part	15	advcl	15:advcl	_
 2-3	Alvarez's	_	_	_	_	_	_	_	_
 2	Alvarez	Alvarez	PROPN	NNP	Number=Sing	5	nmod:poss	5:nmod:poss	_
 3	's	's	PART	POS	_	2	case	2:case	_
@@ -16334,7 +16334,7 @@
 31	the	the	DET	DT	Definite=Def|PronType=Art	32	det	32:det	_
 32	runway	runway	NOUN	NN	Number=Sing	26	obl	26:obl:to	_
 33	by	by	SCONJ	IN	_	34	mark	34:mark	_
-34	transmitting	transmit	VERB	VBG	VerbForm=Ger	26	advcl	26:advcl:by	_
+34	transmitting	transmit	VERB	VBG	Tense=Pres|VerbForm=Part	26	advcl	26:advcl:by	_
 35	verbal	verbal	ADJ	JJ	Degree=Pos	36	amod	36:amod	_
 36	commands	command	NOUN	NNS	Number=Plur	34	obj	34:obj	_
 37	to	to	ADP	IN	_	39	case	39:case	_
@@ -16644,7 +16644,7 @@
 # sent_id = w01111021
 # parallel_id = pud/w01111021
 # text = Deciding to pursue drama, Winstone enrolled at the Corona Stage Academy in Hammersmith.
-1	Deciding	decide	VERB	VBG	VerbForm=Ger	7	advcl	7:advcl	_
+1	Deciding	decide	VERB	VBG	Tense=Pres|VerbForm=Part	7	advcl	7:advcl	_
 2	to	to	PART	TO	_	3	mark	3:mark	_
 3	pursue	pursue	VERB	VB	VerbForm=Inf	1	xcomp	1:xcomp	_
 4	drama	drama	NOUN	NN	Number=Sing	3	obj	3:obj	SpaceAfter=No
@@ -16671,7 +16671,7 @@
 6	Elaine	Elaine	PROPN	NNP	Number=Sing	4	appos	4:appos	SpaceAfter=No
 7	,	,	PUNCT	,	_	2	punct	2:punct	_
 8	while	while	SCONJ	IN	_	9	mark	9:mark	_
-9	filming	film	VERB	VBG	VerbForm=Ger	2	advcl	2:advcl:while	_
+9	filming	film	VERB	VBG	Tense=Pres|VerbForm=Part	2	advcl	2:advcl:while	_
 10	That	that	DET	DT	Number=Sing|PronType=Dem	11	det	11:det	Proper=True
 11	Summer	summer	NOUN	NN	Number=Sing	9	obj	9:obj	_
 12	in	in	ADP	IN	_	13	case	13:case	_
@@ -16803,7 +16803,7 @@
 8	declared	declare	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
 9	victory	victory	NOUN	NN	Number=Sing	8	obj	8:obj	SpaceAfter=No
 10	,	,	PUNCT	,	_	8	punct	8:punct	_
-11	leaving	leave	VERB	VBG	VerbForm=Ger	8	advcl	8:advcl	_
+11	leaving	leave	VERB	VBG	Tense=Pres|VerbForm=Part	8	advcl	8:advcl	_
 12	Indonesian	Indonesian	ADJ	JJ	Degree=Pos	13	amod	13:amod	Proper=True
 13	citizens	citizen	NOUN	NNS	Number=Plur	11	obj	11:obj|14:nsubj:xsubj	_
 14	confused	confused	ADJ	JJ	Degree=Pos	11	xcomp	11:xcomp	SpaceAfter=No
@@ -16814,7 +16814,7 @@
 # text = Prior to taking office Jokowi sought for outgoing President Yudhoyono to take responsibility for the decision to further increase fuel prices by further removing subsidies.
 1	Prior	prior	SCONJ	RB	ExtPos=SCONJ	3	mark	3:mark	_
 2	to	to	SCONJ	IN	_	1	fixed	1:fixed	_
-3	taking	take	VERB	VBG	VerbForm=Ger	6	advcl	6:advcl:prior_to	_
+3	taking	take	VERB	VBG	Tense=Pres|VerbForm=Part	6	advcl	6:advcl:prior_to	_
 4	office	office	NOUN	NN	Number=Sing	3	obj	3:obj	_
 5	Jokowi	Jokowi	PROPN	NNP	Number=Sing	6	nsubj	6:nsubj|12:nsubj:xsubj	_
 6	sought	seek	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
@@ -16835,7 +16835,7 @@
 21	prices	price	NOUN	NNS	Number=Plur	19	obj	19:obj	_
 22	by	by	SCONJ	IN	_	24	mark	24:mark	_
 23	further	further	ADV	RBR	Degree=Cmp	24	advmod	24:advmod	_
-24	removing	remove	VERB	VBG	VerbForm=Ger	19	advcl	19:advcl:by	_
+24	removing	remove	VERB	VBG	Tense=Pres|VerbForm=Part	19	advcl	19:advcl:by	_
 25	subsidies	subsidy	NOUN	NNS	Number=Plur	24	obj	24:obj	SpaceAfter=No
 26	.	.	PUNCT	.	_	6	punct	6:punct	_
 
@@ -16930,7 +16930,7 @@
 # sent_id = w01115025
 # parallel_id = pud/w01115025
 # text = Following a job advertisement found by his sister in The Scotsman, he worked for a year and a half as a staff journalist on the Nottingham Journal.
-1	Following	follow	VERB	VBG	VerbForm=Ger	4	case	4:case	_
+1	Following	follow	VERB	VBG	Tense=Pres|VerbForm=Part	4	case	4:case	_
 2	a	a	DET	DT	Definite=Ind|PronType=Art	4	det	4:det	_
 3	job	job	NOUN	NN	Number=Sing	4	compound	4:compound	_
 4	advertisement	advertisement	NOUN	NN	Number=Sing	14	obl	14:obl:following	_
@@ -17083,7 +17083,7 @@
 6	fiction	fiction	NOUN	NN	Number=Sing	4	nmod	4:nmod:to	_
 7	easy	easy	ADJ	JJ	Degree=Pos	2	xcomp	2:xcomp	SpaceAfter=No
 8	,	,	PUNCT	,	_	2	punct	2:punct	_
-9	explaining	explain	VERB	VBG	VerbForm=Ger	2	advcl	2:advcl	SpaceAfter=No
+9	explaining	explain	VERB	VBG	Tense=Pres|VerbForm=Part	2	advcl	2:advcl	SpaceAfter=No
 10	,	,	PUNCT	,	_	9	punct	9:punct	_
 11	"	"	PUNCT	``	_	17	punct	17:punct	SpaceAfter=No
 12	Every	every	DET	DT	PronType=Tot	13	det	13:det	_
@@ -17259,7 +17259,7 @@
 # sent_id = w01122064
 # parallel_id = pud/w01122064
 # text = Having enjoyed a career peak at home in Australia, Geyer returned to live in Los Angeles in 1984 to concentrate on breaking into the musical scene there.
-1	Having	have	AUX	VBG	VerbForm=Ger	2	aux	2:aux	_
+1	Having	have	AUX	VBG	Tense=Pres|VerbForm=Part	2	aux	2:aux	_
 2	enjoyed	enjoy	VERB	VBN	Tense=Past|VerbForm=Part	12	advcl	12:advcl	_
 3	a	a	DET	DT	Definite=Ind|PronType=Art	5	det	5:det	_
 4	career	career	NOUN	NN	Number=Sing	5	compound	5:compound	_
@@ -17281,7 +17281,7 @@
 20	to	to	PART	TO	_	21	mark	21:mark	_
 21	concentrate	concentrate	VERB	VB	VerbForm=Inf	14	advcl	14:advcl:to	_
 22	on	on	SCONJ	IN	_	23	mark	23:mark	_
-23	breaking	break	VERB	VBG	VerbForm=Ger	21	advcl	21:advcl:on	_
+23	breaking	break	VERB	VBG	Tense=Pres|VerbForm=Part	21	advcl	21:advcl:on	_
 24	into	into	ADP	IN	_	27	case	27:case	_
 25	the	the	DET	DT	Definite=Def|PronType=Art	27	det	27:det	_
 26	musical	musical	ADJ	JJ	Degree=Pos	27	amod	27:amod	_
@@ -17333,7 +17333,7 @@
 # sent_id = w01124049
 # parallel_id = pud/w01124049
 # text = Following her dismissal, Peniston took playing as Glinda the Good Witch in a theatrical production of musical play The Wiz.
-1	Following	follow	VERB	VBG	VerbForm=Ger	3	case	3:case	_
+1	Following	follow	VERB	VBG	Tense=Pres|VerbForm=Part	3	case	3:case	_
 2	her	her	PRON	PRP$	Case=Gen|Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	nmod:poss	3:nmod:poss	_
 3	dismissal	dismissal	NOUN	NN	Number=Sing	6	obl	6:obl:following	SpaceAfter=No
 4	,	,	PUNCT	,	_	6	punct	6:punct	_
@@ -17401,7 +17401,7 @@
 5	in	in	ADP	IN	_	6	case	6:case	_
 6	1770	1770	NUM	CD	NumForm=Digit|NumType=Card	4	obl	4:obl:in	SpaceAfter=No
 7	,	,	PUNCT	,	_	4	punct	4:punct	_
-8	allowing	allow	VERB	VBG	VerbForm=Ger	4	advcl	4:advcl	_
+8	allowing	allow	VERB	VBG	Tense=Pres|VerbForm=Part	4	advcl	4:advcl	_
 9	the	the	DET	DT	Definite=Def|PronType=Art	10	det	10:det	_
 10	Tories	Tory	PROPN	NNPS	Number=Plur	8	iobj	8:iobj|16:nsubj:xsubj	_
 11	led	lead	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	10	acl	10:acl	_
@@ -17632,7 +17632,7 @@
 8	points	point	NOUN	NNS	Number=Plur	9	compound	9:compound	_
 9	standings	standing	NOUN	NNS	Number=Plur	5	obl	5:obl:in	_
 10	and	and	CCONJ	CC	_	11	cc	11:cc	_
-11	leading	lead	VERB	VBG	VerbForm=Ger	5	conj	5:conj:and	_
+11	leading	lead	VERB	VBG	Tense=Pres|VerbForm=Part	5	conj	5:conj:and	_
 12	the	the	DET	DT	Definite=Def|PronType=Art	14	det	14:det	_
 13	last	last	ADJ	JJ	Degree=Pos	14	amod	14:amod	_
 14	33	33	NUM	CD	NumForm=Digit|NumType=Card	11	obj	11:obj	_
@@ -17808,7 +17808,7 @@
 3	330,000	330000	NUM	CD	NumForm=Digit|NumType=Card	4	nummod	4:nummod	_
 4	people	people	NOUN	NNS	Number=Plur	11	nsubj:pass	11:nsubj:pass	SpaceAfter=No
 5	,	,	PUNCT	,	_	4	punct	4:punct	_
-6	including	include	VERB	VBG	VerbForm=Ger	8	case	8:case	_
+6	including	include	VERB	VBG	Tense=Pres|VerbForm=Part	8	case	8:case	_
 7	10,000	10000	NUM	CD	NumForm=Digit|NumType=Card	8	nummod	8:nummod	_
 8	technicians	technician	NOUN	NNS	Number=Plur	4	nmod	4:nmod:including	SpaceAfter=No
 9	,	,	PUNCT	,	_	11	punct	11:punct	_
@@ -18243,7 +18243,7 @@
 3	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	4	cop	4:cop	_
 4	interested	interested	ADJ	JJ	Degree=Pos	0	root	0:root	_
 5	in	in	SCONJ	IN	_	6	mark	6:mark	_
-6	casting	cast	VERB	VBG	VerbForm=Ger	4	advcl	4:advcl:in	_
+6	casting	cast	VERB	VBG	Tense=Pres|VerbForm=Part	4	advcl	4:advcl:in	_
 7	his	his	PRON	PRP$	Case=Gen|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	8	nmod:poss	8:nmod:poss	_
 8	wife	wife	NOUN	NN	Number=Sing	6	obj	6:obj	SpaceAfter=No
 9	,	,	PUNCT	,	_	10	punct	10:punct	_
@@ -18293,7 +18293,7 @@
 # parallel_id = pud/w01137068
 # text = In addressing the Cabinet shortly after German forces crossed the border, Chamberlain placed blame on both Germany and Austria.
 1	In	in	SCONJ	IN	_	2	mark	2:mark	_
-2	addressing	address	VERB	VBG	VerbForm=Ger	14	advcl	14:advcl:in	_
+2	addressing	address	VERB	VBG	Tense=Pres|VerbForm=Part	14	advcl	14:advcl:in	_
 3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	4:det	_
 4	Cabinet	cabinet	NOUN	NN	Number=Sing	2	obj	2:obj	_
 5	shortly	shortly	ADV	RB	_	9	advmod	9:advmod	_
@@ -18338,7 +18338,7 @@
 19	into	into	ADP	IN	_	20	case	20:case	_
 20	Czechoslovakia	Czechoslovakia	PROPN	NNP	Number=Sing	16	obl	16:obl:into	_
 21	without	without	SCONJ	IN	_	22	mark	22:mark	_
-22	stopping	stop	VERB	VBG	VerbForm=Ger	16	advcl	16:advcl:without	_
+22	stopping	stop	VERB	VBG	Tense=Pres|VerbForm=Part	16	advcl	16:advcl:without	_
 23	for	for	ADP	IN	_	25	case	25:case	_
 24	border	border	NOUN	NN	Number=Sing	25	compound	25:compound	_
 25	controls	control	NOUN	NNS	Number=Plur	22	obl	22:obl:for	SpaceAfter=No
@@ -18373,7 +18373,7 @@
 23	at	at	ADP	IN	_	25	case	25:case	_
 24	the	the	DET	DT	Definite=Def|PronType=Art	25	det	25:det	_
 25	club	club	NOUN	NN	Number=Sing	18	conj	8:advcl:while|18:conj:or	_
-26	singing	sing	VERB	VBG	VerbForm=Ger	25	advcl	25:advcl	SpaceAfter=No
+26	singing	sing	VERB	VBG	Tense=Pres|VerbForm=Part	25	advcl	25:advcl	SpaceAfter=No
 27	.	.	PUNCT	.	_	8	punct	8:punct	_
 
 # newdoc id = w01139
@@ -18427,7 +18427,7 @@
 11	Joliot	Joliot	PROPN	NNP	Number=Sing	13	compound	13:compound	SpaceAfter=No
 12	-	-	PUNCT	HYPH	_	13	punct	13:punct	SpaceAfter=No
 13	Curie	Curie	PROPN	NNP	Number=Sing	10	flat	10:flat	_
-14	suggesting	suggest	VERB	VBG	VerbForm=Ger	8	advcl	8:advcl	_
+14	suggesting	suggest	VERB	VBG	Tense=Pres|VerbForm=Part	8	advcl	8:advcl	_
 15	that	that	SCONJ	IN	_	17	mark	17:mark	_
 16	Rona	Rona	PROPN	NNP	Number=Sing	17	nsubj	17:nsubj	_
 17	work	work	VERB	VB	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	ccomp	14:ccomp	_
@@ -18505,7 +18505,7 @@
 # sent_id = w01140033
 # parallel_id = pud/w01140033
 # text = Gaining recognition as an expert in the field, she took those skills back to the Radium Institute along with a small disc of polonium.
-1	Gaining	gain	VERB	VBG	VerbForm=Ger	11	advcl	11:advcl	_
+1	Gaining	gain	VERB	VBG	Tense=Pres|VerbForm=Part	11	advcl	11:advcl	_
 2	recognition	recognition	NOUN	NN	Number=Sing	1	obj	1:obj	_
 3	as	as	ADP	IN	_	5	case	5:case	_
 4	an	a	DET	DT	Definite=Ind|PronType=Art	5	det	5:det	_
@@ -18829,7 +18829,7 @@
 10	April	April	PROPN	NNP	Number=Sing	11	nmod:unmarked	11:nmod:unmarked	_
 11	11	11	NUM	CD	NumForm=Digit|NumType=Card	5	obl	5:obl:on	SpaceAfter=No
 12	,	,	PUNCT	,	_	5	punct	5:punct	_
-13	becoming	become	VERB	VBG	VerbForm=Ger	2	advcl	2:advcl	_
+13	becoming	become	VERB	VBG	Tense=Pres|VerbForm=Part	2	advcl	2:advcl	_
 14	the	the	DET	DT	Definite=Def|PronType=Art	18	det	18:det	_
 15	first	first	ADJ	JJ	Degree=Pos|NumForm=Word|NumType=Ord	18	amod	18:amod	_
 16	serving	serve	VERB	VBG	VerbForm=Ger	18	amod	18:amod	_
@@ -18934,7 +18934,7 @@
 10	in	in	ADP	IN	_	11	case	11:case	_
 11	1991	1991	NUM	CD	NumForm=Digit|NumType=Card	2	obl	2:obl:in	_
 12	after	after	SCONJ	IN	_	13	mark	13:mark	_
-13	securing	secure	VERB	VBG	VerbForm=Ger	2	advcl	2:advcl:after	_
+13	securing	secure	VERB	VBG	Tense=Pres|VerbForm=Part	2	advcl	2:advcl:after	_
 14	a	a	DET	DT	Definite=Ind|PronType=Art	17	det	17:det	_
 15	new	new	ADJ	JJ	Degree=Pos	17	amod	17:amod	_
 16	publishing	publishing	NOUN	NN	Number=Sing	17	compound	17:compound	_
@@ -19256,7 +19256,7 @@
 27	the	the	DET	DT	Definite=Def|PronType=Art	29	det	29:det	_
 28	Balkan	balkan	ADJ	JJ	Degree=Pos	29	amod	29:amod	_
 29	allies	ally	NOUN	NNS	Number=Plur	12	obl	12:obl:between	_
-30	reducing	reduce	VERB	VBG	VerbForm=Ger	12	advcl	12:advcl	_
+30	reducing	reduce	VERB	VBG	Tense=Pres|VerbForm=Part	12	advcl	12:advcl	_
 31	the	the	DET	DT	Definite=Def|PronType=Art	32	det	32:det	_
 32	territory	territory	NOUN	NN	Number=Sing	30	obj	30:obj	_
 33	of	of	ADP	IN	_	34	case	34:case	_
@@ -19512,7 +19512,7 @@
 # sent_id = n02027007
 # parallel_id = pud/n02027007
 # text = According to Parker, Russian Secret Service agents are active in large numbers in Great Britain.
-1	According	accord	VERB	VBG	ExtPos=ADP|VerbForm=Ger	3	case	3:case	_
+1	According	accord	VERB	VBG	ExtPos=ADP|Tense=Pres|VerbForm=Part	3	case	3:case	_
 2	to	to	ADP	IN	_	1	fixed	1:fixed	_
 3	Parker	Parker	PROPN	NNP	Number=Sing	10	obl	10:obl:according_to	SpaceAfter=No
 4	,	,	PUNCT	,	_	10	punct	10:punct	_
@@ -20016,7 +20016,7 @@
 # sent_id = n02052023
 # parallel_id = pud/n02052023
 # text = According to Christian belief, a grave which had been embedded in the chalkstone was the last resting place of Jesus.
-1	According	accord	VERB	VBG	ExtPos=ADP|VerbForm=Ger	4	case	4:case	_
+1	According	accord	VERB	VBG	ExtPos=ADP|Tense=Pres|VerbForm=Part	4	case	4:case	_
 2	to	to	ADP	IN	_	1	fixed	1:fixed	_
 3	Christian	Christian	ADJ	JJ	Degree=Pos	4	amod	4:amod	_
 4	belief	belief	NOUN	NN	Number=Sing	19	obl	19:obl:according_to	SpaceAfter=No
@@ -20215,7 +20215,7 @@
 1	For	for	ADP	IN	_	3	case	3:case	_
 2	the	the	DET	DT	Definite=Def|PronType=Art	3	det	3:det	_
 3	time	time	NOUN	NN	Number=Sing	13	obl	13:obl:for	_
-4	being	be	VERB	VBG	Tense=Pres|VerbForm=Part	3	acl	3:acl	SpaceAfter=No
+4	being	be	VERB	VBG	VerbForm=Ger	3	acl	3:acl	SpaceAfter=No
 5	,	,	PUNCT	,	_	13	punct	13:punct	_
 6	the	the	DET	DT	Definite=Def|PronType=Art	7	det	7:det	_
 7	deal	deal	NOUN	NN	Number=Sing	13	nsubj	13:nsubj	_
@@ -20283,7 +20283,7 @@
 2	warned	warn	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
 3	Europe	Europe	PROPN	NNP	Number=Sing	2	obj	2:obj	_
 4	about	about	SCONJ	IN	_	5	mark	5:mark	_
-5	having	have	VERB	VBG	VerbForm=Ger	2	advcl	2:advcl:about	_
+5	having	have	VERB	VBG	Tense=Pres|VerbForm=Part	2	advcl	2:advcl:about	_
 6	too	too	ADV	RB	_	7	advmod	7:advmod	_
 7	much	much	ADJ	JJ	Degree=Pos	8	amod	8:amod	_
 8	understanding	understanding	NOUN	NN	Number=Sing	5	obj	5:obj	_
@@ -20412,7 +20412,7 @@
 7	completely	completely	ADV	RB	_	8	advmod	8:advmod	_
 8	disappear	disappear	VERB	VB	VerbForm=Inf	0	root	0:root	SpaceAfter=No
 9	:	:	PUNCT	:	_	8	punct	8:punct	_
-10	According	accord	VERB	VBG	ExtPos=ADP|VerbForm=Ger	12	case	12:case	_
+10	According	accord	VERB	VBG	ExtPos=ADP|Tense=Pres|VerbForm=Part	12	case	12:case	_
 11	to	to	ADP	IN	_	10	fixed	10:fixed	_
 12	information	information	NOUN	NN	Number=Sing	23	obl	23:obl:according_to	_
 13	from	from	ADP	IN	_	16	case	16:case	_
@@ -20521,7 +20521,7 @@
 28	have	have	AUX	VBP	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	29	aux	29:aux	_
 29	documented	document	VERB	VBN	Tense=Past|VerbForm=Part	12	conj	4:csubj|12:conj:and	_
 30	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	29	obj	29:obj	_
-31	starting	start	VERB	VBG	VerbForm=Ger	29	advcl	29:advcl	_
+31	starting	start	VERB	VBG	Tense=Pres|VerbForm=Part	29	advcl	29:advcl	_
 32	in	in	ADP	IN	_	33	case	33:case	_
 33	2005	2005	NUM	CD	NumForm=Digit|NumType=Card	31	obl	31:obl:in	_
 34	in	in	ADP	IN	_	37	case	37:case	_
@@ -20611,7 +20611,7 @@
 # sent_id = n03001030
 # parallel_id = pud/n03001030
 # text = According to the programme, she will speak at 23.45.
-1	According	accord	VERB	VBG	ExtPos=ADP|VerbForm=Ger	4	case	4:case	_
+1	According	accord	VERB	VBG	ExtPos=ADP|Tense=Pres|VerbForm=Part	4	case	4:case	_
 2	to	to	ADP	IN	_	4	case	4:case	_
 3	the	the	DET	DT	Definite=Def|PronType=Art	4	det	4:det	_
 4	programme	programme	NOUN	NN	Number=Sing	8	obl	8:obl:to	SpaceAfter=No
@@ -21013,7 +21013,7 @@
 8	into	into	ADP	IN	_	9	case	9:case	_
 9	account	account	NOUN	NN	Number=Sing	4	obl	4:obl:into	_
 10	after	after	SCONJ	IN	_	11	mark	11:mark	_
-11	deducting	deduct	VERB	VBG	VerbForm=Ger	4	advcl	4:advcl:after	_
+11	deducting	deduct	VERB	VBG	Tense=Pres|VerbForm=Part	4	advcl	4:advcl:after	_
 12	this	this	PRON	DT	Number=Sing|PronType=Dem	11	obj	11:obj	_
 13	from	from	ADP	IN	_	16	case	16:case	_
 14	the	the	DET	DT	Definite=Def|PronType=Art	16	det	16:det	_
@@ -21133,7 +21133,7 @@
 # sent_id = n03010012
 # parallel_id = pud/n03010012
 # text = According to Le Figaro, this government plan could free up 42 million euros, of which 15.5 million would go towards security.
-1	According	accord	VERB	VBG	ExtPos=ADP|VerbForm=Ger	3	case	3:case	_
+1	According	accord	VERB	VBG	ExtPos=ADP|Tense=Pres|VerbForm=Part	3	case	3:case	_
 2	to	to	ADP	IN	_	3	case	3:case	_
 3	Le	Le	PROPN	NNP	Number=Sing	10	obl	10:obl:to	_
 4	Figaro	Figaro	PROPN	NNP	Number=Sing	3	flat	3:flat	SpaceAfter=No
@@ -21215,7 +21215,7 @@
 # sent_id = n04001013
 # parallel_id = pud/n04001013
 # text = Having always been close to the Catholic Union, Tina Anselmi attended particularly to the rights of textile workers and teachers.
-1	Having	have	AUX	VBG	VerbForm=Ger	4	aux	4:aux	_
+1	Having	have	AUX	VBG	Tense=Pres|VerbForm=Part	4	aux	4:aux	_
 2	always	always	ADV	RB	PronType=Tot	4	advmod	4:advmod	_
 3	been	be	AUX	VBN	Tense=Past|VerbForm=Part	4	cop	4:cop	_
 4	close	close	ADV	RB	Degree=Pos	12	advcl	12:advcl	_
@@ -21551,7 +21551,7 @@
 22	its	its	PRON	PRP$	Case=Gen|Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	23	nmod:poss	23:nmod:poss	_
 23	behalf	behalf	NOUN	NN	Number=Sing	20	obl	20:obl:on	_
 24	by	by	SCONJ	IN	_	25	mark	25:mark	_
-25	excluding	exclude	VERB	VBG	VerbForm=Ger	20	advcl	20:advcl:by	_
+25	excluding	exclude	VERB	VBG	Tense=Pres|VerbForm=Part	20	advcl	20:advcl:by	_
 26	the	the	DET	DT	Definite=Def|PronType=Art	27	det	27:det	_
 27	possibility	possibility	NOUN	NN	Number=Sing	25	obj	25:obj	_
 28	of	of	SCONJ	IN	_	29	mark	29:mark	_
@@ -21662,7 +21662,7 @@
 16	thoughts	thought	NOUN	NNS	Number=Plur	15	obj	15:obj	SpaceAfter=No
 17	'	'	PUNCT	''	_	15	punct	15:punct	_
 18	by	by	SCONJ	IN	_	19	mark	19:mark	_
-19	helping	help	VERB	VBG	VerbForm=Ger	15	advcl	15:advcl:by	_
+19	helping	help	VERB	VBG	Tense=Pres|VerbForm=Part	15	advcl	15:advcl:by	_
 20	to	to	PART	TO	_	21	mark	21:mark	_
 21	anticipate	anticipate	VERB	VB	VerbForm=Inf	19	xcomp	19:xcomp	_
 22-23	drivers'	_	_	_	_	_	_	_	_
@@ -21770,7 +21770,7 @@
 11	market	market	NOUN	NN	Number=Sing	12	compound	12:compound	_
 12	capitalisation	capitalisation	NOUN	NN	Number=Sing	7	nmod	7:nmod:with	SpaceAfter=No
 13	,	,	PUNCT	,	_	7	punct	7:punct	_
-14	surpassing	surpass	VERB	VBG	VerbForm=Ger	3	advcl	3:advcl	_
+14	surpassing	surpass	VERB	VBG	Tense=Pres|VerbForm=Part	3	advcl	3:advcl	_
 15	ExxonMobil	ExxonMobil	PROPN	NNP	Number=Sing	14	obj	14:obj	SpaceAfter=No
 16	.	.	PUNCT	.	_	3	punct	3:punct	_
 
@@ -22415,10 +22415,10 @@
 4	great	great	ADJ	JJ	Degree=Pos	5	amod	5:amod	_
 5	criticism	criticism	NOUN	NN	Number=Sing	3	obj	3:obj	_
 6	for	for	SCONJ	IN	_	7	mark	7:mark	_
-7	avoiding	avoid	VERB	VBG	VerbForm=Ger	3	advcl	3:advcl:for	_
+7	avoiding	avoid	VERB	VBG	Tense=Pres|VerbForm=Part	3	advcl	3:advcl:for	_
 8	and	and	CCONJ	CC	_	10	cc	10:cc	_
 9	not	not	PART	RB	Polarity=Neg	10	advmod	10:advmod	_
-10	responding	respond	VERB	VBG	VerbForm=Ger	7	conj	3:advcl:for|7:conj:and	_
+10	responding	respond	VERB	VBG	Tense=Pres|VerbForm=Part	7	conj	3:advcl:for|7:conj:and	_
 11	openly	openly	ADV	RB	_	10	advmod	10:advmod	_
 12	to	to	ADP	IN	_	14	case	14:case	_
 13	the	the	DET	DT	Definite=Def|PronType=Art	14	det	14:det	_
@@ -22851,7 +22851,7 @@
 16	free	free	VERB	VB	VerbForm=Inf	14	acl	14:acl:to	_
 17	Bosphorus	Bosphorus	PROPN	NNP	Number=Sing	16	obj	16:obj	_
 18	by	by	SCONJ	IN	_	19	mark	19:mark	_
-19	building	build	VERB	VBG	VerbForm=Ger	16	advcl	16:advcl:by	_
+19	building	build	VERB	VBG	Tense=Pres|VerbForm=Part	16	advcl	16:advcl:by	_
 20	the	the	DET	DT	Definite=Def|PronType=Art	22	det	22:det	_
 21	Istanbul	Istanbul	PROPN	NNP	Number=Sing	22	compound	22:compound	_
 22	Canal	Canal	PROPN	NNP	Number=Sing	19	obj	19:obj|23:nsubj:xsubj	_
@@ -23836,7 +23836,7 @@
 15	Phoenician	Phoenician	ADJ	JJ	Degree=Pos	16	amod	16:amod	Proper=True
 16	alphabet	alphabet	NOUN	NN	Number=Sing	13	obj	13:obj	SpaceAfter=No
 17	,	,	PUNCT	,	_	13	punct	13:punct	_
-18	modifying	modify	VERB	VBG	VerbForm=Ger	13	advcl	13:advcl	_
+18	modifying	modify	VERB	VBG	Tense=Pres|VerbForm=Part	13	advcl	13:advcl	_
 19	it	it	PRON	PRP	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	18	obj	18:obj|21:nsubj:xsubj	_
 20	to	to	PART	TO	_	21	mark	21:mark	_
 21	create	create	VERB	VB	VerbForm=Inf	18	xcomp	18:xcomp	_
@@ -23986,7 +23986,7 @@
 2	was	be	AUX	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	3	aux:pass	3:aux:pass	_
 3	developed	develop	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	0:root	_
 4	by	by	SCONJ	IN	_	5	mark	5:mark	_
-5	establishing	establish	VERB	VBG	VerbForm=Ger	3	advcl	3:advcl:by	_
+5	establishing	establish	VERB	VBG	Tense=Pres|VerbForm=Part	3	advcl	3:advcl:by	_
 6	commercial	commercial	ADJ	JJ	Degree=Pos	7	amod	7:amod	_
 7	outposts	outpost	NOUN	NNS	Number=Plur	5	obj	5:obj	_
 8	throughout	throughout	ADP	IN	_	10	case	10:case	_
@@ -24040,7 +24040,7 @@
 9	1794	1794	NUM	CD	NumForm=Digit|NumType=Card	8	nmod:unmarked	8:nmod:unmarked	SpaceAfter=No|TemporalNPAdjunct=Yes
 10	)	)	PUNCT	-RRB-	_	6	punct	6:punct	SpaceAfter=No
 11	,	,	PUNCT	,	_	23	punct	23:punct	_
-12	easing	ease	VERB	VBG	VerbForm=Ger	23	advcl	23:advcl	_
+12	easing	ease	VERB	VBG	Tense=Pres|VerbForm=Part	23	advcl	23:advcl	_
 13	off	off	ADV	RP	_	12	compound:prt	12:compound:prt	_
 14	the	the	DET	DT	Definite=Def|PronType=Art	15	det	15:det	_
 15	pressure	pressure	NOUN	NN	Number=Sing	12	obj	12:obj	_
@@ -24187,7 +24187,7 @@
 21	Walt	Walt	PROPN	NNP	Number=Sing	17	obl	17:obl:to	_
 22	Disney	Disney	PROPN	NNP	Number=Sing	21	flat	21:flat	SpaceAfter=No
 23	,	,	PUNCT	,	_	17	punct	17:punct	_
-24	asking	ask	VERB	VBG	VerbForm=Ger	17	advcl	17:advcl	_
+24	asking	ask	VERB	VBG	Tense=Pres|VerbForm=Part	17	advcl	17:advcl	_
 25	in	in	ADP	IN	_	26	case	26:case	_
 26	vain	vain	NOUN	NN	Number=Sing	24	obl	24:obl:in	_
 27	for	for	ADP	IN	_	29	case	29:case	_
@@ -24520,7 +24520,7 @@
 4	prehistoric	prehistoric	ADJ	JJ	Degree=Pos	5	amod	5:amod	_
 5	artifacts	artifact	NOUN	NNS	Number=Plur	2	nsubj	2:nsubj	SpaceAfter=No
 6	,	,	PUNCT	,	_	5	punct	5:punct	_
-7	including	include	VERB	VBG	VerbForm=Ger	10	case	10:case	_
+7	including	include	VERB	VBG	Tense=Pres|VerbForm=Part	10	case	10:case	_
 8	several	several	ADJ	JJ	Degree=Pos	10	amod	10:amod	_
 9	different	different	ADJ	JJ	Degree=Pos	10	amod	10:amod	_
 10	menhirs	menhir	NOUN	NNS	Number=Plur	5	nmod	5:nmod:including	_
@@ -24543,7 +24543,7 @@
 10	established	establish	VERB	VBN	Tense=Past|VerbForm=Part|Voice=Pass	0	root	0:root	SpaceAfter=No
 11	,	,	PUNCT	,	_	10	punct	10:punct	_
 12	also	also	ADV	RB	_	13	advmod	13:advmod	_
-13	including	include	VERB	VBG	VerbForm=Ger	14	case	14:case	_
+13	including	include	VERB	VBG	Tense=Pres|VerbForm=Part	14	case	14:case	_
 14	Samnium	Samnium	PROPN	NNP	Number=Sing	10	obl	10:obl:including	SpaceAfter=No
 15	,	,	PUNCT	,	_	16	punct	16:punct	_
 16	parts	part	NOUN	NNS	Number=Plur	14	conj	10:obl:including|14:conj:and	_
@@ -24655,7 +24655,7 @@
 19	artillery	artillery	NOUN	NN	Number=Sing	20	compound	20:compound	_
 20	officer	officer	NOUN	NN	Number=Sing	14	obl	14:obl:upon	SpaceAfter=No
 21	,	,	PUNCT	,	_	20	punct	20:punct	_
-22	following	follow	VERB	VBG	VerbForm=Ger	25	case	25:case	_
+22	following	follow	VERB	VBG	Tense=Pres|VerbForm=Part	25	case	25:case	_
 23	the	the	DET	DT	Definite=Def|PronType=Art	25	det	25:det	_
 24	French	French	ADJ	JJ	Degree=Pos	25	amod	25:amod	Proper=True
 25	Revolution	Revolution	PROPN	NNP	Number=Sing	14	obl	14:obl:following	SpaceAfter=No
@@ -24708,7 +24708,7 @@
 6	fleet	fleet	NOUN	NN	Number=Sing	2	nmod	2:nmod:of	_
 7	resulted	result	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
 8	in	in	SCONJ	IN	_	9	mark	9:mark	_
-9	giving	give	VERB	VBG	VerbForm=Ger	7	advcl	7:advcl:in	_
+9	giving	give	VERB	VBG	Tense=Pres|VerbForm=Part	7	advcl	7:advcl:in	_
 10	up	up	ADP	RP	_	9	compound:prt	9:compound:prt	_
 11	the	the	DET	DT	Definite=Def|PronType=Art	13	det	13:det	_
 12	invasion	invasion	NOUN	NN	Number=Sing	13	compound	13:compound	_
@@ -25197,7 +25197,7 @@
 14	of	of	ADP	IN	_	15	case	15:case	_
 15	capital	capital	NOUN	NN	Number=Sing	13	nmod	13:nmod:of	SpaceAfter=No
 16	,	,	PUNCT	,	_	10	punct	10:punct	_
-17	causing	cause	VERB	VBG	VerbForm=Ger	10	advcl	10:advcl	_
+17	causing	cause	VERB	VBG	Tense=Pres|VerbForm=Part	10	advcl	10:advcl	_
 18	businesses	business	NOUN	NNS	Number=Plur	17	iobj	17:iobj|20:nsubj:xsubj|21:nsubj:xsubj	_
 19	to	to	PART	TO	_	20	mark	20:mark	_
 20	go	go	VERB	VB	VerbForm=Inf	17	xcomp	17:xcomp	_
@@ -25686,15 +25686,15 @@
 6	him	he	PRON	PRP	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	obj	5:obj	_
 7	definitively	definitively	ADV	RB	_	5	advmod	5:advmod	_
 8	by	by	SCONJ	IN	_	9	mark	9:mark	_
-9	prohibiting	prohibit	VERB	VBG	VerbForm=Ger	5	advcl	5:advcl:by	_
+9	prohibiting	prohibit	VERB	VBG	Tense=Pres|VerbForm=Part	5	advcl	5:advcl:by	_
 10	him	he	PRON	PRP	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	9	obj	9:obj	_
 11	from	from	SCONJ	IN	_	12	mark	12:mark	_
-12	competing	compete	VERB	VBG	VerbForm=Ger	9	advcl	9:advcl:from	_
+12	competing	compete	VERB	VBG	Tense=Pres|VerbForm=Part	9	advcl	9:advcl:from	_
 13	at	at	ADP	IN	_	15	case	15:case	_
 14	the	the	DET	DT	Definite=Def|PronType=Art	15	det	15:det	_
 15	consolate	consolate	NOUN	NN	Number=Sing	12	obl	12:obl:at	_
 16	and	and	CCONJ	CC	_	17	cc	17:cc	_
-17	giving	give	VERB	VBG	VerbForm=Ger	9	conj	5:advcl:by|9:conj:and	_
+17	giving	give	VERB	VBG	Tense=Pres|VerbForm=Part	9	conj	5:advcl:by|9:conj:and	_
 18	him	he	PRON	PRP	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	17	iobj	17:iobj	_
 19	the	the	DET	DT	Definite=Def|PronType=Art	20	det	20:det	_
 20	option	option	NOUN	NN	Number=Sing	17	obj	17:obj	_
