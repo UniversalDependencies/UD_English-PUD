@@ -25181,7 +25181,7 @@
 
 # sent_id = w05003119
 # parallel_id = pud/w05003119
-# text = The collapse of and intervention in dozens of banks lead to a flight of capital, causing businesses to go bankrupt.
+# text = The collapse of and intervention in dozens of banks led to a flight of capital, causing businesses to go bankrupt.
 1	The	the	DET	DT	Definite=Def|PronType=Art	2	det	2:det	_
 2	collapse	collapse	NOUN	NN	Number=Sing	10	nsubj	10:nsubj	_
 3	of	of	ADP	IN	_	2	nmod	2:nmod	_
@@ -25191,7 +25191,7 @@
 7	dozens	dozen	NOUN	NNS	Number=Plur	5	nmod	5:nmod:in	_
 8	of	of	ADP	IN	_	9	case	9:case	_
 9	banks	bank	NOUN	NNS	Number=Plur	7	nmod	7:nmod:of	_
-10	lead	lead	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
+10	led	lead	VERB	VBD	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
 11	to	to	ADP	IN	_	13	case	13:case	_
 12	a	a	DET	DT	Definite=Ind|PronType=Art	13	det	13:det	_
 13	flight	flight	NOUN	NN	Number=Sing	10	obl	10:obl:to	_
