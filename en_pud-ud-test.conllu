@@ -4718,8 +4718,8 @@
 4	crack	crack	NOUN	NN	Number=Sing	2	obj	2:obj	_
 5	at	at	ADP	IN	_	6	case	6:case	_
 6	redemption	redemption	NOUN	NN	Number=Sing	4	nmod	4:nmod:at	SpaceAfter=No
-7	,	,	PUNCT	,	_	2	punct	2:punct	_
-8	beating	beat	VERB	VBG	Tense=Pres|VerbForm=Part	2	parataxis	2:parataxis	_
+7	,	,	PUNCT	,	_	8	punct	8:punct	_
+8	beating	beat	VERB	VBG	VerbForm=Ger	4	appos	4:appos	_
 9	England	England	PROPN	NNP	Number=Sing	8	obj	8:obj	SpaceAfter=No
 10	.	.	PUNCT	.	_	2	punct	2:punct	_
 
