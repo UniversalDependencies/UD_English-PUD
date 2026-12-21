@@ -15053,7 +15053,7 @@
 7	the	the	DET	DT	Definite=Def|PronType=Art	9	det	9:det	_
 8	16th	16th	ADJ	JJ	Degree=Pos|NumForm=Combi|NumType=Ord	9	amod	9:amod	_
 9	century	century	NOUN	NN	Number=Sing	2	nmod	2:nmod:during	_
-10	lead	lead	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	0:root	_
+10	lead	lead	VERB	VBD	Mood=Ind|Number=Sing|Person=3|Tense=Past|Typo=Yes|VerbForm=Fin	0	root	0:root	CorrectForm=led
 11	to	to	ADP	IN	_	13	case	13:case	_
 12	a	a	DET	DT	Definite=Ind|PronType=Art	13	det	13:det	_
 13	period	period	NOUN	NN	Number=Sing	10	obl	10:obl:to	_
